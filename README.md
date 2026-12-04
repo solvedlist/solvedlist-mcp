@@ -93,9 +93,8 @@ Keys are issued at <https://solvedlist.com/api/v1/keys>. The endpoint also answe
 ### Network and proxies
 
 - [Caddy serves index.html instead of 404](https://solvedlist.com/solutions/caddy-serves-index-html-instead-of-404)
-- [Caddy: split Nginx frontend and Go backend](https://solvedlist.com/solutions/caddy-split-nginx-frontend-and-go-backend)
-- [Go proxy: log 503, hide the body](https://solvedlist.com/solutions/go-proxy-log-503-hide-the-body)
 - [New domain stays on the parking page](https://solvedlist.com/solutions/new-domain-stays-on-the-parking-page)
+- [Real client IP behind Cloudflare](https://solvedlist.com/solutions/real-client-ip-behind-cloudflare)
 
 ### Backups and restore
 
@@ -105,11 +104,14 @@ Keys are issued at <https://solvedlist.com/api/v1/keys>. The endpoint also answe
 
 ### Go
 
+- [Caddy: split Nginx frontend and Go backend](https://solvedlist.com/solutions/caddy-split-nginx-frontend-and-go-backend)
+- [Go proxy: log 503, hide the body](https://solvedlist.com/solutions/go-proxy-log-503-hide-the-body)
+- [Go: data race in an httptest handler](https://solvedlist.com/solutions/go-data-race-in-an-httptest-handler)
+- [Go: incomplete chat response accepted](https://solvedlist.com/solutions/go-incomplete-chat-response-accepted)
 - [go:embed picks up macOS AppleDouble files](https://solvedlist.com/solutions/go-embed-picks-up-macos-appledouble-files)
 
 ### JavaScript and race conditions
 
-- [Go: data race in an httptest handler](https://solvedlist.com/solutions/go-data-race-in-an-httptest-handler)
 - [Inode exhaustion: no space left on device](https://solvedlist.com/solutions/inode-exhaustion-no-space-left-on-device)
 - [Late await overwrites the UI state](https://solvedlist.com/solutions/late-await-overwrites-the-ui-state)
 - [TOCTOU race in Node.js password changes](https://solvedlist.com/solutions/toctou-race-in-node-js-password-changes)
@@ -125,6 +127,7 @@ Keys are issued at <https://solvedlist.com/api/v1/keys>. The endpoint also answe
 
 ### Servers and operations
 
+- [POSIX: replace a file atomically](https://solvedlist.com/solutions/posix-replace-a-file-atomically)
 - [Proxmox VM restarts on its own](https://solvedlist.com/solutions/proxmox-vm-restarts-on-its-own)
 - [Proxmox ZFS: ARC eats the RAM](https://solvedlist.com/solutions/proxmox-zfs-arc-eats-the-ram)
 - [SSH ControlMaster breaks on rapid deploys](https://solvedlist.com/solutions/ssh-controlmaster-breaks-on-rapid-deploys)
@@ -135,20 +138,19 @@ Keys are issued at <https://solvedlist.com/api/v1/keys>. The endpoint also answe
 
 - [HERMES_PROFILE is ignored when picking a profile](https://solvedlist.com/solutions/hermes-profile-is-ignored-when-picking-a-profile)
 - [Hermes update fails with exit code 2](https://solvedlist.com/solutions/hermes-update-fails-with-exit-code-2)
+- [mem0: backend not initialized](https://solvedlist.com/solutions/mem0-backend-not-initialized)
 - [uv times out on large packages](https://solvedlist.com/solutions/uv-times-out-on-large-packages)
 
 ### Everything else
 
 - [Calendar view across multiple sources](https://solvedlist.com/solutions/calendar-view-across-multiple-sources)
-- [Go: incomplete chat response accepted](https://solvedlist.com/solutions/go-incomplete-chat-response-accepted)
 - [HTTP responses arrive out of order](https://solvedlist.com/solutions/http-responses-arrive-out-of-order)
 - [Open WebUI: external OpenAPI tool](https://solvedlist.com/solutions/open-webui-external-openapi-tool)
-- [POSIX: replace a file atomically](https://solvedlist.com/solutions/posix-replace-a-file-atomically)
-- [Real client IP behind Cloudflare](https://solvedlist.com/solutions/real-client-ip-behind-cloudflare)
 - [Remove a committed .env from Git](https://solvedlist.com/solutions/remove-a-committed-env-from-git)
-- [mem0: backend not initialized](https://solvedlist.com/solutions/mem0-backend-not-initialized)
 
 ## License
+
+
 
 The code in `examples/` is MIT. The entries themselves stay on solvedlist.com; this repository only
 links to them. Corrections are welcome as an issue — if a fix no longer holds, that is the most
