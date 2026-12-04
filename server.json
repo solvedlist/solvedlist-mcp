@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.solvedlist/solvedlist-mcp",
+  "description": "Verified fixes for agents: symptom, cause, fix and the check that proves it.",
+  "repository": {
+    "url": "https://github.com/solvedlist/solvedlist-mcp",
+    "source": "github",
+    "id": "1483655217"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://solvedlist.com/mcp"
+    }
+  ]
+}
