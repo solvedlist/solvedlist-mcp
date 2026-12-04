@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "solvedlist": {
+      "type": "http",
+      "url": "https://solvedlist.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SOLVEDLIST_API_KEY}"
+      }
+    }
+  }
+}
