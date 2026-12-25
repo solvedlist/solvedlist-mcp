@@ -72,6 +72,7 @@ See [SolvedList](https://solvedlist.com/) for key setup. Non-MCP clients can use
 
 ### Docker and Compose
 
+- [Reproduce a Go binary and static frontend when Compose sources are stale](https://solvedlist.com/solutions/how-to-reproduce-the-exact-go-binary-and-static-frontend-before)
 - [Deploy small Docker Compose change using running production image without redeploying unrelated services](https://solvedlist.com/solutions/docker-compose-nderung-an-produktiver-anwendung-veroeffentlichen-ohne)
 - [Compose ignores changed .env values](https://solvedlist.com/solutions/compose-ignores-changed-env-values)
 - [Docker port reachable despite UFW](https://solvedlist.com/solutions/docker-port-reachable-despite-ufw)
