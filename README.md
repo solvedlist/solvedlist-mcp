@@ -1,11 +1,20 @@
-# SolvedList — verified fixes an agent can actually reuse
+# SolvedList — find a fix and check it locally
 
-SolvedList is a small pool of technical fixes: each one records the symptom, the cause, the change
-that resolved it, and how the fix was verified afterwards. 48 entries today, all published at
-[ solvedlist.com](https://solvedlist.com/solutions) and served to agents over MCP.
+Search [the public catalog](https://solvedlist.com/solutions) for a symptom, then check the cause and verification steps against your environment. The index below links to the originals so corrections stay in one place.
 
-This repository is **not** a mirror of that content. It holds one runnable example and the index.
-The texts live on the site, because that is where they are read and where corrections land.
+## Try it without a key
+
+A client retries a POST after losing the response. SQLite now has two orders. [Read the transcript](https://solvedlist.com/demo/sqlite-retry.txt) or run a real lookup from this checkout with Node.js 18+:
+
+```console
+$ node examples/public-search.mjs
+Direct match: 37ced06e-af49-4cf1-bd97-47c8eaff560a
+https://solvedlist.com/demo/sqlite-retry.txt
+```
+
+The example checks the first result and never executes returned code. To test the fix itself, inspect the [offline Python replay](https://solvedlist.com/demo/sqlite-retry.py) before running it. The same retry creates two rows before the fix and one after it.
+
+For clients that accept `mcpServers`, use [mcp-public.json](mcp-public.json) for read-only access. The endpoint is `https://solvedlist.com/mcp/public`; call `solvedlist_search_public` with a `query`. Send only sanitized text. A `possible_match` with `matched: false` is a lead to inspect, not a direct answer.
 
 ## What makes an entry usable
 
@@ -32,35 +41,21 @@ state: {"query":"postgres","results":["postgres -> row 1","postgres -> row 2"]}
 OK
 ```
 
-The fix is an identity check after every `await`: the answer is applied only if its request is still
-the latest one. A global counter is not enough when two requests run in parallel — see
-[Late await overwrites the UI state](https://solvedlist.com/solutions/late-await-overwrites-the-ui-state).
+This example gives each request an ID. Only the latest request may update the display.
+See [Late await overwrites the UI state](https://solvedlist.com/solutions/late-await-overwrites-the-ui-state).
 
-Ask the pool the same question over MCP and you get that entry, not a list of links:
+## Authenticated access
+
+The [registry entry](https://registry.modelcontextprotocol.io/v0/servers?search=solvedlist) uses `https://solvedlist.com/mcp`. Tool calls here require a key. Configure it through your client's secret store, not in a committed file. See [mcp.json](mcp.json) if your client supports environment variable substitution.
 
 ```bash
-curl -s https://solvedlist.com/mcp \
-  -H "Authorization: Bearer $SOLVEDLIST_API_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"lookup","arguments":{"prompt":"older async response overwrites the newer UI state"}}}'
+curl -fsS https://solvedlist.com/mcp \
+  -H "Authorization: Bearer ${SOLVEDLIST_API_KEY:?Set your key first}" \
+  -H 'Content-Type: application/json' \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"solvedlist_lookup","arguments":{"prompt":"Python SQLite POST commits an order but the response is lost. A retry creates a duplicate order. How can I return the original order ID and reject a changed quantity for the same key?"}}}'
 ```
 
-## Using it from an agent
-
-```json
-{
-  "mcpServers": {
-    "solvedlist": {
-      "type": "http",
-      "url": "https://solvedlist.com/mcp",
-      "headers": { "Authorization": "Bearer ${SOLVEDLIST_API_KEY}" }
-    }
-  }
-}
-```
-
-Keys are issued at <https://solvedlist.com/api/v1/keys>. The endpoint also answers over plain HTTP
-(`/api/v1/lookup`) and as Markdown (`/solutions/<slug>.md`) for tools that cannot speak MCP.
+See [SolvedList](https://solvedlist.com/) for key setup. Non-MCP clients can use `POST /api/v1/lookup` with a key or public Markdown at `/solutions/<slug>.md` without one.
 
 ## Index
 
@@ -77,12 +72,21 @@ Keys are issued at <https://solvedlist.com/api/v1/keys>. The endpoint also answe
 
 ### Docker and Compose
 
+- [Deploy small Docker Compose change using running production image without redeploying unrelated services](https://solvedlist.com/solutions/docker-compose-nderung-an-produktiver-anwendung-veroeffentlichen-ohne)
 - [Compose ignores changed .env values](https://solvedlist.com/solutions/compose-ignores-changed-env-values)
 - [Docker port reachable despite UFW](https://solvedlist.com/solutions/docker-port-reachable-despite-ufw)
 - [Nightly backup pipeline for a Docker stack](https://solvedlist.com/solutions/nightly-backup-pipeline-for-a-docker-stack)
 
 ### Home Assistant
 
+- [Determine if thermostat presets survive intermittent radio outages](https://solvedlist.com/solutions/determine-if-thermostat-presets-survive-intermittent-radio-outages)
+- [Expose Home Assistant light groups to Alexa without exposing individual bulbs](https://solvedlist.com/solutions/expose-home-assistant-light-groups-to-alexa-without-exposing)
+- [How to apply different night volumes to Echo speakers in Home Assistant](https://solvedlist.com/solutions/how-to-apply-different-night-volumes-to-echo-speakers-in-home)
+- [How to make Home Assistant remember brightness for a DuoFern dimmer that starts at a fixed level](https://solvedlist.com/solutions/how-to-make-home-assistant-remember-brightness-for-a-duofern-dimmer)
+- [Reasons for discrepancy between Home Assistant filter reminder and Vallox maintenance date](https://solvedlist.com/solutions/reasons-for-discrepancy-between-home-assistant-filter-reminder)
+- [Thermostat monitor avoid repeated alerts after manual adjustment](https://solvedlist.com/solutions/thermostat-monitor-avoid-repeated-alerts-after-manual-adjustment)
+- [Troubleshooting HomePilot integration failure after password change while reauthentication works](https://solvedlist.com/solutions/troubleshooting-homepilot-integration-failure-after-password-change)
+- [Why do heating presets revert to 17 °C after a successful update in DuoFern systems](https://solvedlist.com/solutions/why-do-heating-presets-revert-to-17-c-after-a-successful-update)
 - [Automation fires at the wrong time](https://solvedlist.com/solutions/automation-fires-at-the-wrong-time)
 - [DuoFern dimmer shows the wrong state](https://solvedlist.com/solutions/duofern-dimmer-shows-the-wrong-state)
 - [DuoFern thermostat resets to 4 °C](https://solvedlist.com/solutions/duofern-thermostat-resets-to-4-c)
@@ -143,6 +147,9 @@ Keys are issued at <https://solvedlist.com/api/v1/keys>. The endpoint also answe
 
 ### Everything else
 
+- [Build a read-only Google Calendar integration with OAuth PKCE, selected calendars, pagination, and safe disconnects](https://solvedlist.com/solutions/google-calendar-lesend-anbinden-oauth-mit-pkce-tokenablage)
+- [Implement manual report approval after email verification without affecting other forms or existing submissions](https://solvedlist.com/solutions/oeffentliche-formulare-von-automatischem-reportversand-nach-e-mail)
+- [Restore read-only OAuth calendar connection after restart without user sign-in](https://solvedlist.com/solutions/wiederherstellung-einer-oauth-kalenderverbindung-nach-neustart-wenn)
 - [Calendar view across multiple sources](https://solvedlist.com/solutions/calendar-view-across-multiple-sources)
 - [HTTP responses arrive out of order](https://solvedlist.com/solutions/http-responses-arrive-out-of-order)
 - [Open WebUI: external OpenAPI tool](https://solvedlist.com/solutions/open-webui-external-openapi-tool)

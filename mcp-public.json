@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "solvedlist-public": {
+      "type": "http",
+      "url": "https://solvedlist.com/mcp/public"
+    }
+  }
+}
