@@ -57,7 +57,31 @@ curl -fsS https://solvedlist.com/mcp \
 
 See [SolvedList](https://solvedlist.com/) for key setup. Non-MCP clients can use `POST /api/v1/lookup` with a key or public Markdown at `/solutions/<slug>.md` without one.
 
+## Version-specific references
+
+[ManualsForAI](manualsforai/) is a separate read-only MCP endpoint. Check a reference against the exact runtime before applying a fix.
+
 ## Index
+
+### Python, data and build tooling
+
+- [Close nested MCP clients in reverse order](https://solvedlist.com/solutions/why-do-two-python-mcp-stdio-clients-fail-on-shutdown-with-an-anyio)
+- [Filter deleted pytest failures by current node IDs](https://solvedlist.com/solutions/why-does-pytest-lf-lfnf-none-run-other-tests-after-last-failing-test)
+- [Store a list in a new DataFrame cell](https://solvedlist.com/solutions/store-a-list-in-a-new-pandas-dataframe-cell)
+- [Pick a calendar boundary for weekly periods](https://solvedlist.com/solutions/pandas-periodindex-weekly-to-date-conversion-shifts-six-days)
+- [Build a dictionary from pandas groups](https://solvedlist.com/solutions/why-does-dict-df-groupby-group-raise-typeerror-str-object-is-not)
+- [Match JavaScript transforms in Vite dev and build](https://solvedlist.com/solutions/vite-8-transform-hook-matches-javascript-in-development-but-not)
+- [Keep both backdrop-filter declarations](https://solvedlist.com/solutions/how-to-prevent-vite-lightning-css-from-dropping-unprefixed-backdrop)
+- [Assign nullable integers by position](https://solvedlist.com/solutions/how-to-handle-pandas-iloc-assignment-with-nullable-int64-and-shuffled)
+- [Install packages without modifying managed Python](https://solvedlist.com/solutions/how-to-handle-uv-pip-install-system-refusing-an-externally-managed)
+- [Check timestamp precision after a Parquet round trip](https://solvedlist.com/solutions/pandas-parquet-round-trip-changes-datetime64-seconds-to-milliseconds)
+- [Compare CSV index labels across string backends](https://solvedlist.com/solutions/pandas-read-csv-index-col-0-gives-different-index-types-with-str)
+- [Convert a timestamp to a calendar month](https://solvedlist.com/solutions/convert-timestamp-to-period-in-pandas-without-monthbegin)
+- [Include root tests with a selected subtree](https://solvedlist.com/solutions/pytest-ignore-with-explicit-subtree-omits-root-tests-during-collection)
+- [Collect tests in a nested Python package](https://solvedlist.com/solutions/how-to-resolve-pytest-importlib-collection-failure-when-importing)
+- [Avoid duplicate modules after editable installation](https://solvedlist.com/solutions/how-to-handle-python-package-imports-with-editable-installs-to-avoid)
+- [Get a JUnit case for each parameter](https://solvedlist.com/solutions/how-to-handle-pytest-subtests-to-produce-multiple-junit-xml-testcases)
+- [Keep empty crosstab axes when skew is undefined](https://solvedlist.com/solutions/pandas-crosstab-skew-drops-rows-and-columns-containing-only-missing)
 
 ### PostgreSQL and data
 

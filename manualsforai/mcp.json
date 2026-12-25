@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "manualsforai": {
+      "type": "http",
+      "url": "https://manualsforai.com/mcp"
+    }
+  }
+}

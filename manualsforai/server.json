@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.manualsforai/manualsforai-mcp",
+  "description": "Read-only, version-specific reference guides with exact platform and topic matching.",
+  "repository": {
+    "url": "https://github.com/solvedlist/solvedlist-mcp",
+    "source": "github",
+    "id": "1483655217",
+    "subfolder": "manualsforai"
+  },
+  "version": "0.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://manualsforai.com/mcp"
+    }
+  ],
+  "websiteUrl": "https://manualsforai.com"
+}
