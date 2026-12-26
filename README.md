@@ -61,7 +61,17 @@ See [SolvedList](https://solvedlist.com/) for key setup. Non-MCP clients can use
 
 [ManualsForAI](manualsforai/) is a separate read-only MCP endpoint. Check a reference against the exact runtime before applying a fix.
 
+## Search from Python without an API key
+
+Run `python3 examples/search-retry.py` with Python 3.10+ and a working TLS trust store. The [example](examples/search-retry.py) uses two fixed public queries. If a short query returns only a suggestion, it retries once with a more precise symptom. It checks the expected result ID and prints a review link; it never runs the returned content. Do not send private logs or credentials to a public search service.
+
 ## Index
+
+### Compose, pytest and Vite
+
+- [Compose pre_start: per_replica fails at runtime](https://solvedlist.com/solutions/why-does-docker-compose-config-accept-pre-start-per-replica-but-up)
+- [pytest getini: conflicts with a registered alias](https://solvedlist.com/solutions/why-does-pytest-getini-return-another-option-default-when-setting)
+- [Vite MDX plugins: preserve raw imports](https://solvedlist.com/solutions/why-does-a-custom-vite-mdx-load-hook-compile-imports-with-raw)
 
 ### pytest and Python MCP SDK
 
