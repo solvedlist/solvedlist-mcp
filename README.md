@@ -63,6 +63,30 @@ See [SolvedList](https://solvedlist.com/) for key setup. Non-MCP clients can use
 
 ## Index
 
+### Docker Compose and pandas: 21 troubleshooting guides
+
+- [Compose Watch: ignored files in initial sync](https://solvedlist.com/solutions/docker-compose-watch-initial-sync-copies-nested-ignored-files-despite)
+- [Compose logs: missing final line](https://solvedlist.com/solutions/docker-compose-logs-omits-final-output-without-trailing-newline)
+- [Compose start: optional init dependency](https://solvedlist.com/solutions/docker-compose-start-with-project-name-fails-on-optional-init)
+- [pandas Excel export: missing cells with XlsxWriter](https://solvedlist.com/solutions/pandas-to-excel-loses-cells-with-xlsxwriter-constant-memory-enabled)
+- [Select Stata columns by name](https://solvedlist.com/solutions/pandas-read-stata-columns-tuple-raises-keyerror)
+- [Preserve ties in a single-column sort](https://solvedlist.com/solutions/how-to-maintain-the-order-of-equal-keys-when-using-pandas-sort-values)
+- [Add integer Series with different indexes](https://solvedlist.com/solutions/pandas-series-add-with-fill-value-0-promotes-integer-data-to-float)
+- [Empty categories in Numba min and max](https://solvedlist.com/solutions/pandas-numba-groupby-min-and-max-return-nonmissing-values-for-empty)
+- [Check linearly weighted rolling variance](https://solvedlist.com/solutions/calculate-weighted-rolling-variance-with-custom-linear-window)
+- [Replace a datetime column with text](https://solvedlist.com/solutions/pandas-loc-assignment-to-datetime-column-converts-date-like-strings)
+- [Test a string Series for nonempty values](https://solvedlist.com/solutions/pandas-string-extension-series-raises-typeerror-for-any-and-all)
+- [Keep float64 when reading JSON records](https://solvedlist.com/solutions/how-to-prevent-pandas-read-json-from-converting-floating-point-values)
+- [Exact UInt64 insertion positions](https://solvedlist.com/solutions/pandas-uint64-searchsorted-gives-wrong-insertion-position-above-exact)
+- [Select a frozenset label with loc](https://solvedlist.com/solutions/pandas-loc-raises-keyerror-when-using-frozenset-as-row-label)
+- [Keep the last timestamp in a cut interval](https://solvedlist.com/solutions/how-to-use-pandas-cut-with-integer-bin-count-on-datetime-series)
+- [Time decay across missing observations](https://solvedlist.com/solutions/pandas-ewm-with-times-and-ignore-na-changes-decay-across-missing-days)
+- [Divide an Arrow Series by a scalar](https://solvedlist.com/solutions/pandas-arrowdtype-division-by-one-element-numpy-array-raises)
+- [Assign columns selected by dictionary values](https://solvedlist.com/solutions/pandas-assignment-using-dict-values-adds-a-column-instead-of-updating)
+- [Convert integral Decimal values without rounding](https://solvedlist.com/solutions/pandas-to-numeric-downcast-integer-changes-a-large-integral-decimal)
+- [Apply datetime bounds with missing limits](https://solvedlist.com/solutions/pandas-datetime-series-clip-fails-with-a-missing-per-row-lower-bound)
+- [Retain left-only keys in a MultiIndex outer join](https://solvedlist.com/solutions/pandas-outer-join-of-single-index-to-multiindex-drops-left-only-keys)
+
 ### Python, data and build tooling
 
 - [Close nested MCP clients in reverse order](https://solvedlist.com/solutions/why-do-two-python-mcp-stdio-clients-fail-on-shutdown-with-an-anyio)
