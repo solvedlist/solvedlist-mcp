@@ -67,6 +67,13 @@ Run `python3 examples/search-retry.py` with Python 3.10+ and a working TLS trust
 
 ## Index
 
+### pytest and Click command-line behavior
+
+- [pytest: test folders named --version or -V](https://solvedlist.com/solutions/pytest-exits-successfully-without-running-tests-in-directory-named)
+- [Pass one dictionary to an indirect fixture](https://solvedlist.com/solutions/why-does-pytest-indirect-fixture-receive-dictionary-keys-instead)
+- [Check exception groups after capture](https://solvedlist.com/solutions/why-does-a-failed-pytest-raisesgroup-check-trigger-attributeerror)
+- [Click: negative floats as positional arguments](https://solvedlist.com/solutions/how-to-make-click-command-accept-negative-float-as-positional-argument)
+
 ### Compose, pytest and Vite
 
 - [Compose pre_start: per_replica fails at runtime](https://solvedlist.com/solutions/why-does-docker-compose-config-accept-pre-start-per-replica-but-up)
