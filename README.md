@@ -67,6 +67,11 @@ Run `python3 examples/search-retry.py` with Python 3.10+ and a working TLS trust
 
 ## Index
 
+### Python MCP SDK: lists and missing values
+
+- [Preserve missing list items in MCP results](https://solvedlist.com/solutions/why-do-none-items-disappear-from-text-content-in-python-mcp-list)
+- [Pass a list to a string-only MCP prompt](https://solvedlist.com/solutions/how-to-handle-a-list-str-parameter-in-python-mcp-prompt-when-only)
+
 ### pytest and Click command-line behavior
 
 - [pytest: test folders named --version or -V](https://solvedlist.com/solutions/pytest-exits-successfully-without-running-tests-in-directory-named)
