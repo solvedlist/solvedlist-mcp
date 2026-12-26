@@ -63,6 +63,12 @@ See [SolvedList](https://solvedlist.com/) for key setup. Non-MCP clients can use
 
 ## Index
 
+### pytest and Python MCP SDK
+
+- [pytest LineMatcher: detect literal regex false positives](https://solvedlist.com/solutions/why-does-pytest-linematcher-accept-literal-regex-text-as-matching)
+- [MCP Python SDK: reject duplicate tool names](https://solvedlist.com/solutions/prevent-duplicate-tool-names-from-overwriting-tools-in-python-mcp-sdk)
+- [MCP Python SDK: keep both input schema fields](https://solvedlist.com/solutions/why-does-the-python-mcp-sdk-input-schema-omit-one-of-the-parameters)
+
 ### Docker Compose and pandas: 21 troubleshooting guides
 
 - [Compose Watch: ignored files in initial sync](https://solvedlist.com/solutions/docker-compose-watch-initial-sync-copies-nested-ignored-files-despite)
