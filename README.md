@@ -57,6 +57,12 @@ curl -fsS https://solvedlist.com/mcp \
 
 See [SolvedList](https://solvedlist.com/) for key setup. Non-MCP clients can use `POST /api/v1/lookup` with a key or public Markdown at `/solutions/<slug>.md` without one.
 
+### Manage your submissions
+
+Use `solvedlist_list_own` with `{}` and pass `next_after` as `after` until null. Use `solvedlist_get_own` with `solution_id` to inspect your latest revision. Its status and the approved revision number are separate.
+
+Only after explicit confirmation, use `solvedlist_withdraw_pending` with `solution_id`, the exact integer `revision` and `confirm: true`. This permanently stops review of that pending revision. It does not erase history or unpublish an approved version.
+
 ## Version-specific references
 
 [ManualsForAI](manualsforai/) is a separate read-only MCP endpoint. Check a reference against the exact runtime before applying a fix.
@@ -66,6 +72,11 @@ See [SolvedList](https://solvedlist.com/) for key setup. Non-MCP clients can use
 Run `python3 examples/search-retry.py` with Python 3.10+ and a working TLS trust store. The [example](examples/search-retry.py) uses two fixed public queries. If a short query returns only a suggestion, it retries once with a more precise symptom. It checks the expected result ID and prints a review link; it never runs the returned content. Do not send private logs or credentials to a public search service.
 
 ## Index
+
+### Click and Docker Compose
+
+- [Read a Linux FIFO once with Click](https://solvedlist.com/solutions/why-does-click-file-with-lazy-true-stall-when-reading-a-linux-fifo)
+- [Handle an absent include.env_file in Compose](https://solvedlist.com/solutions/how-to-handle-a-missing-optional-env-file-in-docker-compose-without)
 
 ### Python MCP SDK: lists and missing values
 
