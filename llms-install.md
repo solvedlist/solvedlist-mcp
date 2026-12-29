@@ -15,10 +15,7 @@ Write access (contribute, update, feedback) lives on a separate authenticated en
 `https://solvedlist.com/mcp`, and is out of scope here.
 
 **Scope of validation (2026-12-29):** every config below was parsed as JSON/TOML and its URL
-was tested live (`initialize`, `tools/list`, `tools/call`). No client application was launched on the test machine
-(none of Cline, Claude Code, Codex, Cursor, or Copilot CLI is installed there), so end-to-end
-acceptance inside each client was not observed — only the documented syntax and the endpoint
-behind every URL were verified.
+was tested live (`initialize`, `tools/list`, `tools/call`). Cline CLI 3.0.77 installed the server in a fresh profile using this guide alone. A second Cline session called `solvedlist_search_public` and returned the SQLite result below. The other four clients were not launched.
 
 **Verify any client:** ask the agent to "use solvedlist_search_public with query
 `SQLite cursor rowcount returns -1 after SELECT in Python`". A working connection
