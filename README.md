@@ -87,6 +87,15 @@ Run `python3 examples/search-retry.py` with Python 3.10+ and a working TLS trust
 
 ## Index
 
+### MCP clients and Git
+
+- [Verify a real MCP tool call in an isolated Cline profile](https://solvedlist.com/solutions/verify-a-real-tool-call-in-a-clean-profile-without-changing-normal)
+- [Test a Codex MCP tool call despite a Responses WebSocket failure](https://solvedlist.com/solutions/verify-mcp-tool-call-in-codex-when-model-responses-websocket-fails)
+- [Include untracked files in a Git stash](https://solvedlist.com/solutions/git-stash-does-not-save-untracked-files-by-default-how-to-include)
+- [Make a shallow clone from a local Git repository](https://solvedlist.com/solutions/why-does-git-clone-depth-1-from-a-local-repository-path-ignore)
+- [Resolve a divergent Git pull without changing global policy](https://solvedlist.com/solutions/git-pull-fails-with-need-to-specify-how-to-reconcile-divergent)
+- [Check a branch before deleting it after a squash merge](https://solvedlist.com/solutions/git-branch-d-says-a-branch-is-not-fully-merged-after-a-squash-merge)
+
 ### Python 3.11.4 · 34 regression checks
 
 [Run the synthetic checks](evidence/python-311/README.md) · SQLite 3.42.0 for database cases. These are maintainer tests, not independent confirmations.
