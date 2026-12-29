@@ -1,5 +1,7 @@
 # SolvedList — find a fix and check it locally
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-solvedlist-solvedlist-mcp-b89f899b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-solvedlist-solvedlist-mcp-b89f899b)
+
 Search [the public catalog](https://solvedlist.com/solutions) for a symptom, then check the cause and verification steps against your environment. The index below links to the originals so corrections stay in one place.
 
 [Install without a key](llms-install.md) · [Coding agent guide](mcp-coding-agent-guide.md) · [100-question English/German search test](benchmark/v2/README.md)
