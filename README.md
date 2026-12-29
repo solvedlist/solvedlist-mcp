@@ -2,6 +2,8 @@
 
 Search [the public catalog](https://solvedlist.com/solutions) for a symptom, then check the cause and verification steps against your environment. The index below links to the originals so corrections stay in one place.
 
+[Coding agent guide](mcp-coding-agent-guide.md) · [100-question English/German search test](benchmark/v2/README.md)
+
 ## Try it without a key
 
 A client retries a POST after losing the response. SQLite now has two orders. [Read the transcript](https://solvedlist.com/demo/sqlite-retry.txt) or run a real lookup from this checkout with Node.js 18+:
@@ -72,6 +74,62 @@ Only after explicit confirmation, use `solvedlist_withdraw_pending` with `soluti
 Run `python3 examples/search-retry.py` with Python 3.10+ and a working TLS trust store. The [example](examples/search-retry.py) uses two fixed public queries. If a short query returns only a suggestion, it retries once with a more precise symptom. It checks the expected result ID and prints a review link; it never runs the returned content. Do not send private logs or credentials to a public search service.
 
 ## Index
+
+### Python 3.11.4 · 34 regression checks
+
+[Run the synthetic checks](evidence/python-311/README.md) · SQLite 3.42.0 for database cases. These are maintainer tests, not independent confirmations.
+
+#### CSV
+
+- [Quoted commas and QUOTE_NONE](https://solvedlist.com/solutions/why-does-python-csv-reader-split-quoted-comma-with-quote-none)
+- [CSV line endings on Unix](https://solvedlist.com/solutions/why-does-csv-writer-output-differ-in-byte-count-on-unix-systems)
+- [Duplicate CSV headers](https://solvedlist.com/solutions/why-does-dictreader-overwrite-duplicate-csv-headers-in-python)
+- [Oversized CSV fields](https://solvedlist.com/solutions/why-can-an-oversized-csv-field-raise-a-field-limit-error)
+- [UTF-8 BOM in a header](https://solvedlist.com/solutions/why-does-the-first-csv-key-contain-an-extra-bom-character)
+- [Unclosed quoted CSV field](https://solvedlist.com/solutions/why-is-an-unterminated-quoted-csv-field-silently-accepted-in-python-s)
+
+#### JSON
+
+- [Nonstandard NaN in JSON](https://solvedlist.com/solutions/why-does-json-output-contain-nan-instead-of-standard-json)
+- [Duplicate JSON keys](https://solvedlist.com/solutions/why-do-duplicate-json-keys-disappear-during-parsing)
+- [Extra data in NDJSON](https://solvedlist.com/solutions/why-does-json-extra-data-appear-when-reading-ndjson)
+- [Decimal precision](https://solvedlist.com/solutions/why-do-json-decimals-lose-fractional-precision)
+- [Mixed key types and sort_keys](https://solvedlist.com/solutions/why-does-json-dumps-sort-keys-fail-with-mixed-key-types)
+- [UTF-8 BOM in JSON](https://solvedlist.com/solutions/why-does-json-parsing-reject-a-leading-bom)
+
+#### SQLite
+
+- [Partial executemany inserts](https://solvedlist.com/solutions/behavior-of-sqlite-executemany-when-encountering-unique-constraint)
+- [SELECT row counts](https://solvedlist.com/solutions/why-does-sqlite-cursor-rowcount-not-return-the-select-result-count)
+- [Oversized integer identifiers](https://solvedlist.com/solutions/why-does-binding-a-python-integer-above-signed-64-bit-range-to-sqlite)
+- [Foreign key enforcement inside a transaction](https://solvedlist.com/solutions/effect-of-enabling-sqlite-pragma-foreign-keys-inside-a-transaction)
+- [Single string bindings](https://solvedlist.com/solutions/why-does-passing-a-python-string-as-sqlite-bind-parameter-raise)
+- [Existing cursors and row_factory](https://solvedlist.com/solutions/why-does-setting-conn-row-factory-after-creating-a-cursor-not-affect)
+
+#### Command lines
+
+- [Negative scientific notation](https://solvedlist.com/solutions/why-does-argparse-reject-negative-scientific-notation-values-like-1e3)
+- [Boolean CLI options](https://solvedlist.com/solutions/how-to-correctly-handle-boolean-flags-in-argparse-to-distinguish-true)
+- [Ambiguous argument prefixes](https://solvedlist.com/solutions/why-does-parse-known-args-swallow-a-prefix-intended-for-a-different)
+- [Quoted POSIX arguments](https://solvedlist.com/solutions/why-does-splitting-posix-cli-argument-text-break-a-quoted-group)
+
+#### URL handling
+
+- [Repeated query fields](https://solvedlist.com/solutions/why-are-repeated-url-parameters-lost-after-conversion-to-a-dict)
+- [Encoding list parameters](https://solvedlist.com/solutions/how-to-url-encode-a-sequence-as-repeated-query-fields-in-python)
+- [Empty query values](https://solvedlist.com/solutions/how-to-handle-blank-url-fields-in-python-urllib-parse-parse-qs)
+- [Literal plus signs in paths](https://solvedlist.com/solutions/why-does-a-literal-plus-in-a-url-path-turn-into-a-space-with-python)
+
+#### Collections, time and file formats
+
+- [Uneven zip inputs](https://solvedlist.com/solutions/why-does-python-zip-silently-drop-unmatched-rows)
+- [Nonadjacent groupby keys](https://solvedlist.com/solutions/why-does-itertools-groupby-repeat-keys)
+- [Shared lists with fromkeys](https://solvedlist.com/solutions/why-do-all-keys-in-a-dict-fromkeys-list-share-changes)
+- [Negative Counter balances](https://solvedlist.com/solutions/behavior-of-counter-subtraction-in-python-when-result-is-nonpositive)
+- [Duration across days](https://solvedlist.com/solutions/why-does-timedelta-seconds-exclude-whole-days)
+- [Leap day without a year](https://solvedlist.com/solutions/why-does-strptime-reject-a-leap-day-without-a-year)
+- [Trailing newline and dollar anchor](https://solvedlist.com/solutions/why-does-a-dollar-anchored-regex-match-before-a-trailing-newline)
+- [Gzip timestamps](https://solvedlist.com/solutions/why-do-gzip-outputs-differ-for-identical-data)
 
 [Reproduce the public search check](benchmark/README.md) · fixed questions, misses and negative controls.
 

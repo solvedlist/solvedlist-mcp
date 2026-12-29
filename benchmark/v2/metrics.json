@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-29",
+ "public_guides": 116,
+ "queries": 100,
+ "pairs": 50,
+ "user_agent": "SolvedList-Growth-Check",
+ "primary_threshold": 0.68,
+ "fallback_threshold": 0.55,
+ "queries_sha256": "782589b481369c88449e879a4b50b68fab0e819121d09e6a96858feb56f7512f",
+ "before_primary_only": {
+  "positive": {
+   "first": 64,
+   "miss": 16
+  },
+  "negative": {
+   "abstained": 20
+  },
+  "en_positive": {
+   "first": 37,
+   "miss": 3
+  },
+  "de_positive": {
+   "first": 27,
+   "miss": 13
+  }
+ },
+ "after_with_fallback": {
+  "positive": {
+   "first": 72,
+   "miss": 8
+  },
+  "negative": {
+   "abstained": 20
+  },
+  "en_positive": {
+   "first": 40
+  },
+  "de_positive": {
+   "first": 32,
+   "miss": 8
+  }
+ },
+ "fallback_accepted": [
+  "old-05-en",
+  "old-05-de",
+  "old-14-en",
+  "old-14-de",
+  "newp-17-de",
+  "newp-18-en",
+  "newp-18-de",
+  "newp-21-de"
+ ],
+ "fallback_false_positives": [],
+ "remaining_misses": [
+  "old-02-de",
+  "old-04-de",
+  "old-11-de",
+  "old-12-de",
+  "newp-13-de",
+  "newp-15-de",
+  "newp-19-de",
+  "newp-20-de"
+ ]
+}

@@ -1,0 +1,2212 @@
+[
+ {
+  "id": "old-00-en",
+  "pair": "old-00",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why isn't Docker Compose waiting for PostgreSQL to become ready?",
+  "expected": "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.88738656,
+   "ids": [
+    "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-00-de",
+  "pair": "old-00",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum wartet Docker Compose nicht darauf, dass PostgreSQL bereit ist?",
+  "expected": "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7795464,
+   "ids": [
+    "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-01-en",
+  "pair": "old-01",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why does my go test -race report a data race in an httptest handler?",
+  "expected": "5c86f899-cf74-4a20-914f-7ace0e1f838c",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8720467,
+   "ids": [
+    "5c86f899-cf74-4a20-914f-7ace0e1f838c"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "5c86f899-cf74-4a20-914f-7ace0e1f838c"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-01-de",
+  "pair": "old-01",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum meldet mein go test -race eine data race in einem httptest Handler?",
+  "expected": "5c86f899-cf74-4a20-914f-7ace0e1f838c",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7137449,
+   "ids": [
+    "5c86f899-cf74-4a20-914f-7ace0e1f838c"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "5c86f899-cf74-4a20-914f-7ace0e1f838c"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-02-en",
+  "pair": "old-02",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why do Home Assistant scripts stop working after 30 minutes?",
+  "expected": "32e2336c-e053-4ac7-bad4-622becf3f88e",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7474873,
+   "ids": [
+    "32e2336c-e053-4ac7-bad4-622becf3f88e"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "32e2336c-e053-4ac7-bad4-622becf3f88e"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-02-de",
+  "pair": "old-02",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum hören Home Assistant-Skripte nach 30 Minuten auf zu funktionieren?",
+  "expected": "32e2336c-e053-4ac7-bad4-622becf3f88e",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.5872648,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.5872648,
+   "ids": [
+    "32e2336c-e053-4ac7-bad4-622becf3f88e"
+   ],
+   "anchors": [
+    "assistant-skripte"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "miss",
+  "used_fallback": false
+ },
+ {
+  "id": "old-03-en",
+  "pair": "old-03",
+  "lang": "en",
+  "kind": "positive",
+  "query": "How to install with uv pip when it refuses an externally managed system environment?",
+  "expected": "293aa4c7-9f36-476f-988a-598c5e7df6cf",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8558709,
+   "ids": [
+    "293aa4c7-9f36-476f-988a-598c5e7df6cf"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "293aa4c7-9f36-476f-988a-598c5e7df6cf"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-03-de",
+  "pair": "old-03",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Wie installiere ich mit uv pip, wenn es eine extern verwaltete Systemumgebung ablehnt?",
+  "expected": "293aa4c7-9f36-476f-988a-598c5e7df6cf",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7407802,
+   "ids": [
+    "293aa4c7-9f36-476f-988a-598c5e7df6cf"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "293aa4c7-9f36-476f-988a-598c5e7df6cf"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-04-en",
+  "pair": "old-04",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pytest --import-mode=importlib cannot collect tests importing version from a nested package",
+  "expected": "3f14b91b-cbe4-496a-a850-66027fda3b14",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.74067366,
+   "ids": [
+    "3f14b91b-cbe4-496a-a850-66027fda3b14"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "3f14b91b-cbe4-496a-a850-66027fda3b14"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-04-de",
+  "pair": "old-04",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pytest --import-mode=importlib kann Tests nicht sammeln, die version aus einem verschachtelten Paket importieren",
+  "expected": "3f14b91b-cbe4-496a-a850-66027fda3b14",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.58140314,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.58136845,
+   "ids": [
+    "3f14b91b-cbe4-496a-a850-66027fda3b14"
+   ],
+   "anchors": [
+    "import-mode"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "miss",
+  "used_fallback": false
+ },
+ {
+  "id": "old-05-en",
+  "pair": "old-05",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why is the mem0 backend showing as not initialized?",
+  "expected": "f4b5f02a-314d-4f7c-8dc7-dc823279a48f",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.55335855,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.55335855,
+   "ids": [
+    "f4b5f02a-314d-4f7c-8dc7-dc823279a48f"
+   ],
+   "anchors": [
+    "mem0"
+   ],
+   "accepted": true
+  },
+  "accepted_ids": [
+   "f4b5f02a-314d-4f7c-8dc7-dc823279a48f"
+  ],
+  "outcome": "first",
+  "used_fallback": true
+ },
+ {
+  "id": "old-05-de",
+  "pair": "old-05",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum wird das mem0 Backend als nicht initialisiert angezeigt?",
+  "expected": "f4b5f02a-314d-4f7c-8dc7-dc823279a48f",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.61238194,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.61238194,
+   "ids": [
+    "f4b5f02a-314d-4f7c-8dc7-dc823279a48f"
+   ],
+   "anchors": [
+    "mem0"
+   ],
+   "accepted": true
+  },
+  "accepted_ids": [
+   "f4b5f02a-314d-4f7c-8dc7-dc823279a48f"
+  ],
+  "outcome": "first",
+  "used_fallback": true
+ },
+ {
+  "id": "old-06-en",
+  "pair": "old-06",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why does a pandas Parquet round trip change datetime64 seconds to milliseconds?",
+  "expected": "8e424d79-947d-4c1c-9c79-cf293458e858",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8721859,
+   "ids": [
+    "8e424d79-947d-4c1c-9c79-cf293458e858"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "8e424d79-947d-4c1c-9c79-cf293458e858"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-06-de",
+  "pair": "old-06",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum ändert ein pandas Parquet Round Trip datetime64 Sekunden in Millisekunden?",
+  "expected": "8e424d79-947d-4c1c-9c79-cf293458e858",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7827688,
+   "ids": [
+    "8e424d79-947d-4c1c-9c79-cf293458e858"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "8e424d79-947d-4c1c-9c79-cf293458e858"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-07-en",
+  "pair": "old-07",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why does pandas to_numeric downcast change a large integral decimal?",
+  "expected": "17f6e12d-eff7-449f-b2e8-78509426dddd",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8588047,
+   "ids": [
+    "17f6e12d-eff7-449f-b2e8-78509426dddd"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "17f6e12d-eff7-449f-b2e8-78509426dddd"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-07-de",
+  "pair": "old-07",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum verändert das Downcasting von pandas to_numeric eine große ganzzahlige Dezimalzahl?",
+  "expected": "17f6e12d-eff7-449f-b2e8-78509426dddd",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7502953,
+   "ids": [
+    "17f6e12d-eff7-449f-b2e8-78509426dddd"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "17f6e12d-eff7-449f-b2e8-78509426dddd"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-08-en",
+  "pair": "old-08",
+  "lang": "en",
+  "kind": "positive",
+  "query": "How can I stop Proxmox ZFS ARC from eating all the RAM?",
+  "expected": "470658e9-4afc-4453-99de-8b7909d32ddb",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7823416,
+   "ids": [
+    "470658e9-4afc-4453-99de-8b7909d32ddb"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "470658e9-4afc-4453-99de-8b7909d32ddb"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-08-de",
+  "pair": "old-08",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Wie kann ich verhindern, dass der Proxmox ZFS ARC den gesamten RAM frisst?",
+  "expected": "470658e9-4afc-4453-99de-8b7909d32ddb",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7280487,
+   "ids": [
+    "470658e9-4afc-4453-99de-8b7909d32ddb"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "470658e9-4afc-4453-99de-8b7909d32ddb"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-09-en",
+  "pair": "old-09",
+  "lang": "en",
+  "kind": "positive",
+  "query": "How to configure a systemd timer as a dead man's switch?",
+  "expected": "b2cd4749-ea54-469b-a82b-fecd77953c0b",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8363162,
+   "ids": [
+    "b2cd4749-ea54-469b-a82b-fecd77953c0b"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "b2cd4749-ea54-469b-a82b-fecd77953c0b"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-09-de",
+  "pair": "old-09",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Wie konfiguriere ich einen systemd Timer als Dead Man's Switch?",
+  "expected": "b2cd4749-ea54-469b-a82b-fecd77953c0b",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.72790444,
+   "ids": [
+    "b2cd4749-ea54-469b-a82b-fecd77953c0b"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "b2cd4749-ea54-469b-a82b-fecd77953c0b"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-10-en",
+  "pair": "old-10",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Vite 8 JS files hit my transform hook only in dev, not in production builds",
+  "expected": "42d9b811-2602-4248-ac51-b09063e4f560",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8300844,
+   "ids": [
+    "42d9b811-2602-4248-ac51-b09063e4f560"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "42d9b811-2602-4248-ac51-b09063e4f560"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-10-de",
+  "pair": "old-10",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Vite 8 JS-Dateien erreichen meinen Transform Hook nur in dev, nicht in Production Builds",
+  "expected": "42d9b811-2602-4248-ac51-b09063e4f560",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7221415,
+   "ids": [
+    "42d9b811-2602-4248-ac51-b09063e4f560"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "42d9b811-2602-4248-ac51-b09063e4f560"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-11-en",
+  "pair": "old-11",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Converting a pandas groupby to dict: why is a str object not callable?",
+  "expected": "f18df6df-160f-459a-84cb-d094d2af351e",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7842773,
+   "ids": [
+    "f18df6df-160f-459a-84cb-d094d2af351e"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "f18df6df-160f-459a-84cb-d094d2af351e"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-11-de",
+  "pair": "old-11",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas groupby in dict umwandeln: Warum ist ein str Objekt nicht callable?",
+  "expected": "f18df6df-160f-459a-84cb-d094d2af351e",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.6340554,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "miss",
+  "used_fallback": false
+ },
+ {
+  "id": "old-12-en",
+  "pair": "old-12",
+  "lang": "en",
+  "kind": "positive",
+  "query": "HTTP status is 200 but Python fails to parse JSON because the API returned an HTML page",
+  "expected": "8a3da20f-96c0-47de-b9d3-2d6863bee2cc",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.68645537,
+   "ids": [
+    "8a3da20f-96c0-47de-b9d3-2d6863bee2cc"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "8a3da20f-96c0-47de-b9d3-2d6863bee2cc"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-12-de",
+  "pair": "old-12",
+  "lang": "de",
+  "kind": "positive",
+  "query": "HTTP-Status ist 200, aber Python kann JSON nicht parsen, weil die API eine HTML-Seite zurückgegeben hat",
+  "expected": "8a3da20f-96c0-47de-b9d3-2d6863bee2cc",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.5690749,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.56917304,
+   "ids": [
+    "8a3da20f-96c0-47de-b9d3-2d6863bee2cc"
+   ],
+   "anchors": [
+    "http-status",
+    "html-seite"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "miss",
+  "used_fallback": false
+ },
+ {
+  "id": "old-13-en",
+  "pair": "old-13",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Python DictReader to JSON drops a column called null when a row has extra cells",
+  "expected": "8463da72-5141-4d37-95ab-463cab0151d7",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.80478024,
+   "ids": [
+    "8463da72-5141-4d37-95ab-463cab0151d7"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "8463da72-5141-4d37-95ab-463cab0151d7"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-13-de",
+  "pair": "old-13",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Python DictReader zu JSON verliert eine Spalte namens null, wenn eine Zeile zusätzliche Zellen hat",
+  "expected": "8463da72-5141-4d37-95ab-463cab0151d7",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7050221,
+   "ids": [
+    "8463da72-5141-4d37-95ab-463cab0151d7"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "8463da72-5141-4d37-95ab-463cab0151d7"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "old-14-en",
+  "pair": "old-14",
+  "lang": "en",
+  "kind": "positive",
+  "query": "sqlite3 rollback did not undo inserts after executescript hit a UNIQUE constraint",
+  "expected": "c4a5d6b5-e464-40d9-9de7-f1bc167d022f",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.6447449,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.6448417,
+   "ids": [
+    "c4a5d6b5-e464-40d9-9de7-f1bc167d022f"
+   ],
+   "anchors": [
+    "sqlite3"
+   ],
+   "accepted": true
+  },
+  "accepted_ids": [
+   "c4a5d6b5-e464-40d9-9de7-f1bc167d022f"
+  ],
+  "outcome": "first",
+  "used_fallback": true
+ },
+ {
+  "id": "old-14-de",
+  "pair": "old-14",
+  "lang": "de",
+  "kind": "positive",
+  "query": "sqlite3 rollback hat Inserts nicht rückgängig gemacht, nachdem executescript auf eine UNIQUE Constraint gestoßen ist",
+  "expected": "c4a5d6b5-e464-40d9-9de7-f1bc167d022f",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.56391215,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.5640007,
+   "ids": [
+    "c4a5d6b5-e464-40d9-9de7-f1bc167d022f"
+   ],
+   "anchors": [
+    "sqlite3"
+   ],
+   "accepted": true
+  },
+  "accepted_ids": [
+   "c4a5d6b5-e464-40d9-9de7-f1bc167d022f"
+  ],
+  "outcome": "first",
+  "used_fallback": true
+ },
+ {
+  "id": "old-15-en",
+  "pair": "old-15",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How do I enable Redis keyspace notifications for expired keys?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.33478314,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "old-15-de",
+  "pair": "old-15",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie aktiviere ich Redis Keyspace Notifications für abgelaufene Keys?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.3626463,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "old-16-en",
+  "pair": "old-16",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How can I give SwiftUI list rows a different separator color?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.27833745,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.27827403,
+   "ids": [],
+   "anchors": [
+    "swiftui"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "old-16-de",
+  "pair": "old-16",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie kann ich SwiftUI Listenzeilen eine andere Trennlinienfarbe geben?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.22678134,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.22676405,
+   "ids": [],
+   "anchors": [
+    "swiftui"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "old-17-en",
+  "pair": "old-17",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How can I keep LaTeX table headers on each page with longtable?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.24148235,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.24148235,
+   "ids": [],
+   "anchors": [
+    "latex"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "old-17-de",
+  "pair": "old-17",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie kann ich mit longtable LaTeX Tabellenüberschriften auf jeder Seite behalten?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.25923187,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.25928926,
+   "ids": [],
+   "anchors": [
+    "latex"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "old-18-en",
+  "pair": "old-18",
+  "lang": "en",
+  "kind": "negative",
+  "query": "Why does Gradle offline mode fail to resolve an Android plugin?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.28892517,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "old-18-de",
+  "pair": "old-18",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Warum kann Gradle im Offline-Modus ein Android Plugin nicht auflösen?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.3296825,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.32967454,
+   "ids": [],
+   "anchors": [
+    "offline-modus"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "old-19-en",
+  "pair": "old-19",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How do I configure a Rust workspace to inherit edition settings?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.32624364,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "old-19-de",
+  "pair": "old-19",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie konfiguriere ich einen Rust Workspace so, dass er Edition-Einstellungen erbt?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.29178405,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.29172948,
+   "ids": [],
+   "anchors": [
+    "edition-einstellungen"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-00-en",
+  "pair": "newp-00",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why does Docker Compose fail on an optional env_file that is missing?",
+  "expected": "dd1578fb-40ca-4fcb-9d4d-596370463e51",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.89482117,
+   "ids": [
+    "dd1578fb-40ca-4fcb-9d4d-596370463e51",
+    "beebaeca-b1dc-4ede-a798-d16fded779ac"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "dd1578fb-40ca-4fcb-9d4d-596370463e51",
+   "beebaeca-b1dc-4ede-a798-d16fded779ac"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-00-de",
+  "pair": "newp-00",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum schlägt Docker Compose bei einer optionalen env_file fehl, die fehlt?",
+  "expected": "dd1578fb-40ca-4fcb-9d4d-596370463e51",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.76489496,
+   "ids": [
+    "dd1578fb-40ca-4fcb-9d4d-596370463e51"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "dd1578fb-40ca-4fcb-9d4d-596370463e51"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-01-en",
+  "pair": "newp-01",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Click File with lazy=True hangs reading a FIFO with a single writer",
+  "expected": "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.88344353,
+   "ids": [
+    "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-01-de",
+  "pair": "newp-01",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Click File mit lazy=True hängt beim Lesen einer FIFO mit einem einzelnen Writer",
+  "expected": "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.70594823,
+   "ids": [
+    "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-02-en",
+  "pair": "newp-02",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Python MCP prompt rejects a list[str] parameter because only strings arrive",
+  "expected": "a6665bac-cf41-406c-a11b-ef261752d2a2",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7846801,
+   "ids": [
+    "a6665bac-cf41-406c-a11b-ef261752d2a2"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "a6665bac-cf41-406c-a11b-ef261752d2a2"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-02-de",
+  "pair": "newp-02",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Python MCP Prompt lehnt einen list[str]-Parameter ab, weil nur Strings ankommen",
+  "expected": "a6665bac-cf41-406c-a11b-ef261752d2a2",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.6816994,
+   "ids": [
+    "a6665bac-cf41-406c-a11b-ef261752d2a2"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "a6665bac-cf41-406c-a11b-ef261752d2a2"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-03-en",
+  "pair": "newp-03",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pytest RaisesGroup check for ValueError ends in AttributeError",
+  "expected": "778e6177-2642-41b2-a71b-fba5eb1a5ca2",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8057291,
+   "ids": [
+    "778e6177-2642-41b2-a71b-fba5eb1a5ca2"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "778e6177-2642-41b2-a71b-fba5eb1a5ca2"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-03-de",
+  "pair": "newp-03",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pytest RaisesGroup-Prüfung auf ValueError endet in AttributeError",
+  "expected": "778e6177-2642-41b2-a71b-fba5eb1a5ca2",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.6848002,
+   "ids": [
+    "778e6177-2642-41b2-a71b-fba5eb1a5ca2"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "778e6177-2642-41b2-a71b-fba5eb1a5ca2"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-04-en",
+  "pair": "newp-04",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Duplicate tool names overwrite earlier tools in Python MCP ToolManager",
+  "expected": "bf442e2e-49a7-437d-804e-dd84070a1f10",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8566741,
+   "ids": [
+    "bf442e2e-49a7-437d-804e-dd84070a1f10"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "bf442e2e-49a7-437d-804e-dd84070a1f10"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-04-de",
+  "pair": "newp-04",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Doppelte Tool-Namen überschreiben frühere Tools im Python MCP ToolManager",
+  "expected": "bf442e2e-49a7-437d-804e-dd84070a1f10",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.75894785,
+   "ids": [
+    "bf442e2e-49a7-437d-804e-dd84070a1f10"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "bf442e2e-49a7-437d-804e-dd84070a1f10"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-05-en",
+  "pair": "newp-05",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Vite MDX load hook compiles imports as ?raw",
+  "expected": "ed3af71f-15fd-47e6-a8bb-a4b1290651f9",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.9187029,
+   "ids": [
+    "ed3af71f-15fd-47e6-a8bb-a4b1290651f9"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "ed3af71f-15fd-47e6-a8bb-a4b1290651f9"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-05-de",
+  "pair": "newp-05",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Vite MDX Load Hook kompiliert Imports als ?raw",
+  "expected": "ed3af71f-15fd-47e6-a8bb-a4b1290651f9",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8437599,
+   "ids": [
+    "ed3af71f-15fd-47e6-a8bb-a4b1290651f9"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "ed3af71f-15fd-47e6-a8bb-a4b1290651f9"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-06-en",
+  "pair": "newp-06",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas datetime clip fails when the lower bound is per row",
+  "expected": "0e99617f-bccd-4359-92e2-b8111c669d64",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.91791385,
+   "ids": [
+    "0e99617f-bccd-4359-92e2-b8111c669d64",
+    "19af885e-cd37-4b0f-bb86-5705cd2e0520"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "0e99617f-bccd-4359-92e2-b8111c669d64",
+   "19af885e-cd37-4b0f-bb86-5705cd2e0520"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-06-de",
+  "pair": "newp-06",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas datetime clip schlägt fehl, wenn die untere Grenze pro Zeile festgelegt ist",
+  "expected": "0e99617f-bccd-4359-92e2-b8111c669d64",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7308034,
+   "ids": [
+    "0e99617f-bccd-4359-92e2-b8111c669d64"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "0e99617f-bccd-4359-92e2-b8111c669d64"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-07-en",
+  "pair": "newp-07",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas ewm with times and ignore_na changes decay across missing days",
+  "expected": "91b0ae91-4b6e-4d0f-80e9-1de8203d8290",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.99999964,
+   "ids": [
+    "91b0ae91-4b6e-4d0f-80e9-1de8203d8290"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "91b0ae91-4b6e-4d0f-80e9-1de8203d8290"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-07-de",
+  "pair": "newp-07",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas ewm mit times und ignore_na ändert den Decay über fehlende Tage",
+  "expected": "91b0ae91-4b6e-4d0f-80e9-1de8203d8290",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8563894,
+   "ids": [
+    "91b0ae91-4b6e-4d0f-80e9-1de8203d8290"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "91b0ae91-4b6e-4d0f-80e9-1de8203d8290"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-08-en",
+  "pair": "newp-08",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas cut with integer bins on datetime returns NaN for max timestamp",
+  "expected": "c5c330a7-6425-46fb-ad0a-186dda2f19fe",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.89908874,
+   "ids": [
+    "c5c330a7-6425-46fb-ad0a-186dda2f19fe"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "c5c330a7-6425-46fb-ad0a-186dda2f19fe"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-08-de",
+  "pair": "newp-08",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas cut mit Integer-Bins auf datetime liefert NaN für den maximalen Timestamp",
+  "expected": "c5c330a7-6425-46fb-ad0a-186dda2f19fe",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7901563,
+   "ids": [
+    "c5c330a7-6425-46fb-ad0a-186dda2f19fe"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "c5c330a7-6425-46fb-ad0a-186dda2f19fe"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-09-en",
+  "pair": "newp-09",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas string extension Series any and all raise TypeError",
+  "expected": "508979df-e26f-4cc0-ba2f-5783942e8a9c",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.9601321,
+   "ids": [
+    "508979df-e26f-4cc0-ba2f-5783942e8a9c"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "508979df-e26f-4cc0-ba2f-5783942e8a9c"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-09-de",
+  "pair": "newp-09",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas String Extension Series any und all werfen TypeError",
+  "expected": "508979df-e26f-4cc0-ba2f-5783942e8a9c",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8128446,
+   "ids": [
+    "508979df-e26f-4cc0-ba2f-5783942e8a9c"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "508979df-e26f-4cc0-ba2f-5783942e8a9c"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-10-en",
+  "pair": "newp-10",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas sort_values keeps original order of equal keys",
+  "expected": "99edb154-a608-4b7c-ac59-f44d5852eb1f",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.89250755,
+   "ids": [
+    "99edb154-a608-4b7c-ac59-f44d5852eb1f"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "99edb154-a608-4b7c-ac59-f44d5852eb1f"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-10-de",
+  "pair": "newp-10",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas sort_values behält die ursprüngliche Reihenfolge gleicher Keys bei",
+  "expected": "99edb154-a608-4b7c-ac59-f44d5852eb1f",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7362004,
+   "ids": [
+    "99edb154-a608-4b7c-ac59-f44d5852eb1f"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "99edb154-a608-4b7c-ac59-f44d5852eb1f"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-11-en",
+  "pair": "newp-11",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas to_excel with XlsxWriter constant_memory loses cells",
+  "expected": "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8916133,
+   "ids": [
+    "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-11-de",
+  "pair": "newp-11",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas to_excel mit XlsxWriter constant_memory verliert Zellen",
+  "expected": "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.799036,
+   "ids": [
+    "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-12-en",
+  "pair": "newp-12",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Docker Compose logs omits final line without trailing newline",
+  "expected": "546b896b-9f72-477b-9550-e90e92935545",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.9201509,
+   "ids": [
+    "546b896b-9f72-477b-9550-e90e92935545"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "546b896b-9f72-477b-9550-e90e92935545"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-12-de",
+  "pair": "newp-12",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Docker Compose logs lässt die letzte Zeile ohne abschließenden Zeilenumbruch weg",
+  "expected": "546b896b-9f72-477b-9550-e90e92935545",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7970085,
+   "ids": [
+    "546b896b-9f72-477b-9550-e90e92935545"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "546b896b-9f72-477b-9550-e90e92935545"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-13-en",
+  "pair": "newp-13",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Reproduce exact Go binary and static frontend before deploying a patch",
+  "expected": "6acc656e-07ed-42ff-ac53-06cec352541e",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7223673,
+   "ids": [
+    "6acc656e-07ed-42ff-ac53-06cec352541e"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "6acc656e-07ed-42ff-ac53-06cec352541e"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-13-de",
+  "pair": "newp-13",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Exakt dasselbe Go Binary und statische Frontend reproduzieren, bevor ein Patch deployt wird",
+  "expected": "6acc656e-07ed-42ff-ac53-06cec352541e",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.5008321,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "miss",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-14-en",
+  "pair": "newp-14",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Manual report approval after email verification without affecting other forms",
+  "expected": "4f361769-7f49-43e1-b337-7fc380023407",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8994198,
+   "ids": [
+    "4f361769-7f49-43e1-b337-7fc380023407"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "4f361769-7f49-43e1-b337-7fc380023407"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-14-de",
+  "pair": "newp-14",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Manuelle Report-Genehmigung nach E-Mail-Verifizierung, ohne andere Formulare zu beeinflussen",
+  "expected": "4f361769-7f49-43e1-b337-7fc380023407",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.68059313,
+   "ids": [
+    "4f361769-7f49-43e1-b337-7fc380023407"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "4f361769-7f49-43e1-b337-7fc380023407"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-15-en",
+  "pair": "newp-15",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Crash-safe approval in PostgreSQL",
+  "expected": "abf288c3-012a-4b2a-bb1a-6975716fa26a",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7269559,
+   "ids": [
+    "abf288c3-012a-4b2a-bb1a-6975716fa26a"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "abf288c3-012a-4b2a-bb1a-6975716fa26a"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-15-de",
+  "pair": "newp-15",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Absturzsichere Genehmigung in PostgreSQL",
+  "expected": "abf288c3-012a-4b2a-bb1a-6975716fa26a",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.5328498,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.5327996,
+   "ids": [],
+   "anchors": [
+    "postgresql"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "miss",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-16-en",
+  "pair": "newp-16",
+  "lang": "en",
+  "kind": "positive",
+  "query": "BEFORE DELETE trigger blocks ON DELETE CASCADE",
+  "expected": "764efd83-ab42-4db8-bfd6-b804768467eb",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7461599,
+   "ids": [
+    "764efd83-ab42-4db8-bfd6-b804768467eb"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "764efd83-ab42-4db8-bfd6-b804768467eb"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-16-de",
+  "pair": "newp-16",
+  "lang": "de",
+  "kind": "positive",
+  "query": "BEFORE DELETE Trigger blockiert ON DELETE CASCADE",
+  "expected": "764efd83-ab42-4db8-bfd6-b804768467eb",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.6898913,
+   "ids": [
+    "764efd83-ab42-4db8-bfd6-b804768467eb"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "764efd83-ab42-4db8-bfd6-b804768467eb"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-17-en",
+  "pair": "newp-17",
+  "lang": "en",
+  "kind": "positive",
+  "query": "go:embed picks up macOS AppleDouble files",
+  "expected": "628a941d-af8b-4f72-97be-b282c1e71640",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.73072755,
+   "ids": [
+    "628a941d-af8b-4f72-97be-b282c1e71640"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "628a941d-af8b-4f72-97be-b282c1e71640"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-17-de",
+  "pair": "newp-17",
+  "lang": "de",
+  "kind": "positive",
+  "query": "go:embed erfasst macOS AppleDouble Dateien",
+  "expected": "628a941d-af8b-4f72-97be-b282c1e71640",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.64114183,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.64083284,
+   "ids": [
+    "628a941d-af8b-4f72-97be-b282c1e71640"
+   ],
+   "anchors": [
+    "macos",
+    "appledouble"
+   ],
+   "accepted": true
+  },
+  "accepted_ids": [
+   "628a941d-af8b-4f72-97be-b282c1e71640"
+  ],
+  "outcome": "first",
+  "used_fallback": true
+ },
+ {
+  "id": "newp-18-en",
+  "pair": "newp-18",
+  "lang": "en",
+  "kind": "positive",
+  "query": "sshd PasswordAuthentication no has no effect",
+  "expected": "122ea5a5-a76b-41cf-a291-39ae7cb376bf",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.67990017,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.6798859,
+   "ids": [
+    "122ea5a5-a76b-41cf-a291-39ae7cb376bf"
+   ],
+   "anchors": [
+    "passwordauthentication"
+   ],
+   "accepted": true
+  },
+  "accepted_ids": [
+   "122ea5a5-a76b-41cf-a291-39ae7cb376bf"
+  ],
+  "outcome": "first",
+  "used_fallback": true
+ },
+ {
+  "id": "newp-18-de",
+  "pair": "newp-18",
+  "lang": "de",
+  "kind": "positive",
+  "query": "sshd PasswordAuthentication no hat keine Wirkung",
+  "expected": "122ea5a5-a76b-41cf-a291-39ae7cb376bf",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.5862063,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.58619356,
+   "ids": [
+    "122ea5a5-a76b-41cf-a291-39ae7cb376bf"
+   ],
+   "anchors": [
+    "passwordauthentication"
+   ],
+   "accepted": true
+  },
+  "accepted_ids": [
+   "122ea5a5-a76b-41cf-a291-39ae7cb376bf"
+  ],
+  "outcome": "first",
+  "used_fallback": true
+ },
+ {
+  "id": "newp-19-en",
+  "pair": "newp-19",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Get the real client IP behind Cloudflare",
+  "expected": "94789783-09b8-4a0d-9cbc-eb222fd4a470",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7285269,
+   "ids": [
+    "94789783-09b8-4a0d-9cbc-eb222fd4a470"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "94789783-09b8-4a0d-9cbc-eb222fd4a470"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-19-de",
+  "pair": "newp-19",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Die echte Client-IP hinter Cloudflare ermitteln",
+  "expected": "94789783-09b8-4a0d-9cbc-eb222fd4a470",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.64027303,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.6402659,
+   "ids": [
+    "94789783-09b8-4a0d-9cbc-eb222fd4a470"
+   ],
+   "anchors": [
+    "client-ip"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "miss",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-20-en",
+  "pair": "newp-20",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pgvector ivfflat index returns zero rows",
+  "expected": "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.68452966,
+   "ids": [
+    "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-20-de",
+  "pair": "newp-20",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pgvector ivfflat Index liefert null Zeilen",
+  "expected": "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.5534413,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "miss",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-21-en",
+  "pair": "newp-21",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Caddy serves index.html instead of 404",
+  "expected": "439478d4-8867-42af-9f62-829a7b475a3a",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7626399,
+   "ids": [
+    "439478d4-8867-42af-9f62-829a7b475a3a"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "439478d4-8867-42af-9f62-829a7b475a3a"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-21-de",
+  "pair": "newp-21",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Caddy liefert index.html statt 404",
+  "expected": "439478d4-8867-42af-9f62-829a7b475a3a",
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.6611569,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": true,
+   "best_similarity": 0.6611569,
+   "ids": [
+    "439478d4-8867-42af-9f62-829a7b475a3a"
+   ],
+   "anchors": [
+    "index.html"
+   ],
+   "accepted": true
+  },
+  "accepted_ids": [
+   "439478d4-8867-42af-9f62-829a7b475a3a"
+  ],
+  "outcome": "first",
+  "used_fallback": true
+ },
+ {
+  "id": "newp-22-en",
+  "pair": "newp-22",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Docker published port is reachable despite UFW",
+  "expected": "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.8393028,
+   "ids": [
+    "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-22-de",
+  "pair": "newp-22",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Docker veröffentlichter Port ist trotz UFW erreichbar",
+  "expected": "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7250891,
+   "ids": [
+    "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-23-en",
+  "pair": "newp-23",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Hermes update fails with exit code 2",
+  "expected": "1d231b3f-2b4a-4f1c-91e6-a39211ec7323",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.9030683,
+   "ids": [
+    "1d231b3f-2b4a-4f1c-91e6-a39211ec7323"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "1d231b3f-2b4a-4f1c-91e6-a39211ec7323"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-23-de",
+  "pair": "newp-23",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Hermes Update schlägt mit Exit-Code 2 fehl",
+  "expected": "1d231b3f-2b4a-4f1c-91e6-a39211ec7323",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.72818786,
+   "ids": [
+    "1d231b3f-2b4a-4f1c-91e6-a39211ec7323"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "1d231b3f-2b4a-4f1c-91e6-a39211ec7323"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-24-en",
+  "pair": "newp-24",
+  "lang": "en",
+  "kind": "positive",
+  "query": "IMAP UID pagination skips messages when UIDs have gaps",
+  "expected": "4eab876c-a253-4c87-9f91-149804a83cc8",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.74023986,
+   "ids": [
+    "4eab876c-a253-4c87-9f91-149804a83cc8"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "4eab876c-a253-4c87-9f91-149804a83cc8"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newp-24-de",
+  "pair": "newp-24",
+  "lang": "de",
+  "kind": "positive",
+  "query": "IMAP UID-Paginierung überspringt Nachrichten, wenn UIDs Lücken haben",
+  "expected": "4eab876c-a253-4c87-9f91-149804a83cc8",
+  "primary": {
+   "matched": true,
+   "best_similarity": 0.7823882,
+   "ids": [
+    "4eab876c-a253-4c87-9f91-149804a83cc8"
+   ]
+  },
+  "fallback": null,
+  "accepted_ids": [
+   "4eab876c-a253-4c87-9f91-149804a83cc8"
+  ],
+  "outcome": "first",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-00-en",
+  "pair": "newn-00",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How to configure Prometheus Alertmanager mute timings for weekends?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.45519713,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-00-de",
+  "pair": "newn-00",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie konfiguriere ich Prometheus Alertmanager Mute Timings für Wochenenden?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.44574398,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-01-en",
+  "pair": "newn-01",
+  "lang": "en",
+  "kind": "negative",
+  "query": "Why do Blender Geometry Nodes instance offsets ignore scale?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.27791893,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-01-de",
+  "pair": "newn-01",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Warum ignorieren Blender Geometry Nodes Instanz-Offsets die Skalierung?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.28920743,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.28920743,
+   "ids": [],
+   "anchors": [
+    "instanz-offsets"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-02-en",
+  "pair": "newn-02",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How to refresh an Excel PivotTable cache with a VBA macro?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.37813604,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.37809736,
+   "ids": [],
+   "anchors": [
+    "pivottable"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-02-de",
+  "pair": "newn-02",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie aktualisiere ich den Excel PivotTable-Cache mit einem VBA-Makro?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.35531372,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.35531372,
+   "ids": [],
+   "anchors": [
+    "pivottable-cache",
+    "vba-makro"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-03-en",
+  "pair": "newn-03",
+  "lang": "en",
+  "kind": "negative",
+  "query": "Why does a Kafka consumer group keep rebalancing after every deploy?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.36275,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-03-de",
+  "pair": "newn-03",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Warum rebalanciert eine Kafka Consumer Group nach jedem Deploy immer wieder?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.37160787,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-04-en",
+  "pair": "newn-04",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How to recover a locked Terraform state file in an S3 backend?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.2881772,
+   "ids": []
+  },
+  "fallback": null,
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ },
+ {
+  "id": "newn-04-de",
+  "pair": "newn-04",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie stelle ich eine gesperrte Terraform State-Datei in einem S3 Backend wieder her?",
+  "expected": null,
+  "primary": {
+   "matched": false,
+   "best_similarity": 0.38449273,
+   "ids": []
+  },
+  "fallback": {
+   "threshold": 0.55,
+   "matched": false,
+   "best_similarity": 0.38449273,
+   "ids": [],
+   "anchors": [
+    "state-datei"
+   ],
+   "accepted": false
+  },
+  "accepted_ids": [],
+  "outcome": "abstained",
+  "used_fallback": false
+ }
+]

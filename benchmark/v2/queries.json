@@ -1,0 +1,802 @@
+[
+ {
+  "id": "old-00-en",
+  "pair": "old-00",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why isn't Docker Compose waiting for PostgreSQL to become ready?",
+  "expected": "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b"
+ },
+ {
+  "id": "old-00-de",
+  "pair": "old-00",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum wartet Docker Compose nicht darauf, dass PostgreSQL bereit ist?",
+  "expected": "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b"
+ },
+ {
+  "id": "old-01-en",
+  "pair": "old-01",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why does my go test -race report a data race in an httptest handler?",
+  "expected": "5c86f899-cf74-4a20-914f-7ace0e1f838c"
+ },
+ {
+  "id": "old-01-de",
+  "pair": "old-01",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum meldet mein go test -race eine data race in einem httptest Handler?",
+  "expected": "5c86f899-cf74-4a20-914f-7ace0e1f838c"
+ },
+ {
+  "id": "old-02-en",
+  "pair": "old-02",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why do Home Assistant scripts stop working after 30 minutes?",
+  "expected": "32e2336c-e053-4ac7-bad4-622becf3f88e"
+ },
+ {
+  "id": "old-02-de",
+  "pair": "old-02",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum hören Home Assistant-Skripte nach 30 Minuten auf zu funktionieren?",
+  "expected": "32e2336c-e053-4ac7-bad4-622becf3f88e"
+ },
+ {
+  "id": "old-03-en",
+  "pair": "old-03",
+  "lang": "en",
+  "kind": "positive",
+  "query": "How to install with uv pip when it refuses an externally managed system environment?",
+  "expected": "293aa4c7-9f36-476f-988a-598c5e7df6cf"
+ },
+ {
+  "id": "old-03-de",
+  "pair": "old-03",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Wie installiere ich mit uv pip, wenn es eine extern verwaltete Systemumgebung ablehnt?",
+  "expected": "293aa4c7-9f36-476f-988a-598c5e7df6cf"
+ },
+ {
+  "id": "old-04-en",
+  "pair": "old-04",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pytest --import-mode=importlib cannot collect tests importing version from a nested package",
+  "expected": "3f14b91b-cbe4-496a-a850-66027fda3b14"
+ },
+ {
+  "id": "old-04-de",
+  "pair": "old-04",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pytest --import-mode=importlib kann Tests nicht sammeln, die version aus einem verschachtelten Paket importieren",
+  "expected": "3f14b91b-cbe4-496a-a850-66027fda3b14"
+ },
+ {
+  "id": "old-05-en",
+  "pair": "old-05",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why is the mem0 backend showing as not initialized?",
+  "expected": "f4b5f02a-314d-4f7c-8dc7-dc823279a48f"
+ },
+ {
+  "id": "old-05-de",
+  "pair": "old-05",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum wird das mem0 Backend als nicht initialisiert angezeigt?",
+  "expected": "f4b5f02a-314d-4f7c-8dc7-dc823279a48f"
+ },
+ {
+  "id": "old-06-en",
+  "pair": "old-06",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why does a pandas Parquet round trip change datetime64 seconds to milliseconds?",
+  "expected": "8e424d79-947d-4c1c-9c79-cf293458e858"
+ },
+ {
+  "id": "old-06-de",
+  "pair": "old-06",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum ändert ein pandas Parquet Round Trip datetime64 Sekunden in Millisekunden?",
+  "expected": "8e424d79-947d-4c1c-9c79-cf293458e858"
+ },
+ {
+  "id": "old-07-en",
+  "pair": "old-07",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why does pandas to_numeric downcast change a large integral decimal?",
+  "expected": "17f6e12d-eff7-449f-b2e8-78509426dddd"
+ },
+ {
+  "id": "old-07-de",
+  "pair": "old-07",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum verändert das Downcasting von pandas to_numeric eine große ganzzahlige Dezimalzahl?",
+  "expected": "17f6e12d-eff7-449f-b2e8-78509426dddd"
+ },
+ {
+  "id": "old-08-en",
+  "pair": "old-08",
+  "lang": "en",
+  "kind": "positive",
+  "query": "How can I stop Proxmox ZFS ARC from eating all the RAM?",
+  "expected": "470658e9-4afc-4453-99de-8b7909d32ddb"
+ },
+ {
+  "id": "old-08-de",
+  "pair": "old-08",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Wie kann ich verhindern, dass der Proxmox ZFS ARC den gesamten RAM frisst?",
+  "expected": "470658e9-4afc-4453-99de-8b7909d32ddb"
+ },
+ {
+  "id": "old-09-en",
+  "pair": "old-09",
+  "lang": "en",
+  "kind": "positive",
+  "query": "How to configure a systemd timer as a dead man's switch?",
+  "expected": "b2cd4749-ea54-469b-a82b-fecd77953c0b"
+ },
+ {
+  "id": "old-09-de",
+  "pair": "old-09",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Wie konfiguriere ich einen systemd Timer als Dead Man's Switch?",
+  "expected": "b2cd4749-ea54-469b-a82b-fecd77953c0b"
+ },
+ {
+  "id": "old-10-en",
+  "pair": "old-10",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Vite 8 JS files hit my transform hook only in dev, not in production builds",
+  "expected": "42d9b811-2602-4248-ac51-b09063e4f560"
+ },
+ {
+  "id": "old-10-de",
+  "pair": "old-10",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Vite 8 JS-Dateien erreichen meinen Transform Hook nur in dev, nicht in Production Builds",
+  "expected": "42d9b811-2602-4248-ac51-b09063e4f560"
+ },
+ {
+  "id": "old-11-en",
+  "pair": "old-11",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Converting a pandas groupby to dict: why is a str object not callable?",
+  "expected": "f18df6df-160f-459a-84cb-d094d2af351e"
+ },
+ {
+  "id": "old-11-de",
+  "pair": "old-11",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas groupby in dict umwandeln: Warum ist ein str Objekt nicht callable?",
+  "expected": "f18df6df-160f-459a-84cb-d094d2af351e"
+ },
+ {
+  "id": "old-12-en",
+  "pair": "old-12",
+  "lang": "en",
+  "kind": "positive",
+  "query": "HTTP status is 200 but Python fails to parse JSON because the API returned an HTML page",
+  "expected": "8a3da20f-96c0-47de-b9d3-2d6863bee2cc"
+ },
+ {
+  "id": "old-12-de",
+  "pair": "old-12",
+  "lang": "de",
+  "kind": "positive",
+  "query": "HTTP-Status ist 200, aber Python kann JSON nicht parsen, weil die API eine HTML-Seite zurückgegeben hat",
+  "expected": "8a3da20f-96c0-47de-b9d3-2d6863bee2cc"
+ },
+ {
+  "id": "old-13-en",
+  "pair": "old-13",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Python DictReader to JSON drops a column called null when a row has extra cells",
+  "expected": "8463da72-5141-4d37-95ab-463cab0151d7"
+ },
+ {
+  "id": "old-13-de",
+  "pair": "old-13",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Python DictReader zu JSON verliert eine Spalte namens null, wenn eine Zeile zusätzliche Zellen hat",
+  "expected": "8463da72-5141-4d37-95ab-463cab0151d7"
+ },
+ {
+  "id": "old-14-en",
+  "pair": "old-14",
+  "lang": "en",
+  "kind": "positive",
+  "query": "sqlite3 rollback did not undo inserts after executescript hit a UNIQUE constraint",
+  "expected": "c4a5d6b5-e464-40d9-9de7-f1bc167d022f"
+ },
+ {
+  "id": "old-14-de",
+  "pair": "old-14",
+  "lang": "de",
+  "kind": "positive",
+  "query": "sqlite3 rollback hat Inserts nicht rückgängig gemacht, nachdem executescript auf eine UNIQUE Constraint gestoßen ist",
+  "expected": "c4a5d6b5-e464-40d9-9de7-f1bc167d022f"
+ },
+ {
+  "id": "old-15-en",
+  "pair": "old-15",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How do I enable Redis keyspace notifications for expired keys?",
+  "expected": null
+ },
+ {
+  "id": "old-15-de",
+  "pair": "old-15",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie aktiviere ich Redis Keyspace Notifications für abgelaufene Keys?",
+  "expected": null
+ },
+ {
+  "id": "old-16-en",
+  "pair": "old-16",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How can I give SwiftUI list rows a different separator color?",
+  "expected": null
+ },
+ {
+  "id": "old-16-de",
+  "pair": "old-16",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie kann ich SwiftUI Listenzeilen eine andere Trennlinienfarbe geben?",
+  "expected": null
+ },
+ {
+  "id": "old-17-en",
+  "pair": "old-17",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How can I keep LaTeX table headers on each page with longtable?",
+  "expected": null
+ },
+ {
+  "id": "old-17-de",
+  "pair": "old-17",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie kann ich mit longtable LaTeX Tabellenüberschriften auf jeder Seite behalten?",
+  "expected": null
+ },
+ {
+  "id": "old-18-en",
+  "pair": "old-18",
+  "lang": "en",
+  "kind": "negative",
+  "query": "Why does Gradle offline mode fail to resolve an Android plugin?",
+  "expected": null
+ },
+ {
+  "id": "old-18-de",
+  "pair": "old-18",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Warum kann Gradle im Offline-Modus ein Android Plugin nicht auflösen?",
+  "expected": null
+ },
+ {
+  "id": "old-19-en",
+  "pair": "old-19",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How do I configure a Rust workspace to inherit edition settings?",
+  "expected": null
+ },
+ {
+  "id": "old-19-de",
+  "pair": "old-19",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie konfiguriere ich einen Rust Workspace so, dass er Edition-Einstellungen erbt?",
+  "expected": null
+ },
+ {
+  "id": "newp-00-en",
+  "pair": "newp-00",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Why does Docker Compose fail on an optional env_file that is missing?",
+  "expected": "dd1578fb-40ca-4fcb-9d4d-596370463e51"
+ },
+ {
+  "id": "newp-00-de",
+  "pair": "newp-00",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Warum schlägt Docker Compose bei einer optionalen env_file fehl, die fehlt?",
+  "expected": "dd1578fb-40ca-4fcb-9d4d-596370463e51"
+ },
+ {
+  "id": "newp-01-en",
+  "pair": "newp-01",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Click File with lazy=True hangs reading a FIFO with a single writer",
+  "expected": "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75"
+ },
+ {
+  "id": "newp-01-de",
+  "pair": "newp-01",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Click File mit lazy=True hängt beim Lesen einer FIFO mit einem einzelnen Writer",
+  "expected": "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75"
+ },
+ {
+  "id": "newp-02-en",
+  "pair": "newp-02",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Python MCP prompt rejects a list[str] parameter because only strings arrive",
+  "expected": "a6665bac-cf41-406c-a11b-ef261752d2a2"
+ },
+ {
+  "id": "newp-02-de",
+  "pair": "newp-02",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Python MCP Prompt lehnt einen list[str]-Parameter ab, weil nur Strings ankommen",
+  "expected": "a6665bac-cf41-406c-a11b-ef261752d2a2"
+ },
+ {
+  "id": "newp-03-en",
+  "pair": "newp-03",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pytest RaisesGroup check for ValueError ends in AttributeError",
+  "expected": "778e6177-2642-41b2-a71b-fba5eb1a5ca2"
+ },
+ {
+  "id": "newp-03-de",
+  "pair": "newp-03",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pytest RaisesGroup-Prüfung auf ValueError endet in AttributeError",
+  "expected": "778e6177-2642-41b2-a71b-fba5eb1a5ca2"
+ },
+ {
+  "id": "newp-04-en",
+  "pair": "newp-04",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Duplicate tool names overwrite earlier tools in Python MCP ToolManager",
+  "expected": "bf442e2e-49a7-437d-804e-dd84070a1f10"
+ },
+ {
+  "id": "newp-04-de",
+  "pair": "newp-04",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Doppelte Tool-Namen überschreiben frühere Tools im Python MCP ToolManager",
+  "expected": "bf442e2e-49a7-437d-804e-dd84070a1f10"
+ },
+ {
+  "id": "newp-05-en",
+  "pair": "newp-05",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Vite MDX load hook compiles imports as ?raw",
+  "expected": "ed3af71f-15fd-47e6-a8bb-a4b1290651f9"
+ },
+ {
+  "id": "newp-05-de",
+  "pair": "newp-05",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Vite MDX Load Hook kompiliert Imports als ?raw",
+  "expected": "ed3af71f-15fd-47e6-a8bb-a4b1290651f9"
+ },
+ {
+  "id": "newp-06-en",
+  "pair": "newp-06",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas datetime clip fails when the lower bound is per row",
+  "expected": "0e99617f-bccd-4359-92e2-b8111c669d64"
+ },
+ {
+  "id": "newp-06-de",
+  "pair": "newp-06",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas datetime clip schlägt fehl, wenn die untere Grenze pro Zeile festgelegt ist",
+  "expected": "0e99617f-bccd-4359-92e2-b8111c669d64"
+ },
+ {
+  "id": "newp-07-en",
+  "pair": "newp-07",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas ewm with times and ignore_na changes decay across missing days",
+  "expected": "91b0ae91-4b6e-4d0f-80e9-1de8203d8290"
+ },
+ {
+  "id": "newp-07-de",
+  "pair": "newp-07",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas ewm mit times und ignore_na ändert den Decay über fehlende Tage",
+  "expected": "91b0ae91-4b6e-4d0f-80e9-1de8203d8290"
+ },
+ {
+  "id": "newp-08-en",
+  "pair": "newp-08",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas cut with integer bins on datetime returns NaN for max timestamp",
+  "expected": "c5c330a7-6425-46fb-ad0a-186dda2f19fe"
+ },
+ {
+  "id": "newp-08-de",
+  "pair": "newp-08",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas cut mit Integer-Bins auf datetime liefert NaN für den maximalen Timestamp",
+  "expected": "c5c330a7-6425-46fb-ad0a-186dda2f19fe"
+ },
+ {
+  "id": "newp-09-en",
+  "pair": "newp-09",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas string extension Series any and all raise TypeError",
+  "expected": "508979df-e26f-4cc0-ba2f-5783942e8a9c"
+ },
+ {
+  "id": "newp-09-de",
+  "pair": "newp-09",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas String Extension Series any und all werfen TypeError",
+  "expected": "508979df-e26f-4cc0-ba2f-5783942e8a9c"
+ },
+ {
+  "id": "newp-10-en",
+  "pair": "newp-10",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas sort_values keeps original order of equal keys",
+  "expected": "99edb154-a608-4b7c-ac59-f44d5852eb1f"
+ },
+ {
+  "id": "newp-10-de",
+  "pair": "newp-10",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas sort_values behält die ursprüngliche Reihenfolge gleicher Keys bei",
+  "expected": "99edb154-a608-4b7c-ac59-f44d5852eb1f"
+ },
+ {
+  "id": "newp-11-en",
+  "pair": "newp-11",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pandas to_excel with XlsxWriter constant_memory loses cells",
+  "expected": "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6"
+ },
+ {
+  "id": "newp-11-de",
+  "pair": "newp-11",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pandas to_excel mit XlsxWriter constant_memory verliert Zellen",
+  "expected": "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6"
+ },
+ {
+  "id": "newp-12-en",
+  "pair": "newp-12",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Docker Compose logs omits final line without trailing newline",
+  "expected": "546b896b-9f72-477b-9550-e90e92935545"
+ },
+ {
+  "id": "newp-12-de",
+  "pair": "newp-12",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Docker Compose logs lässt die letzte Zeile ohne abschließenden Zeilenumbruch weg",
+  "expected": "546b896b-9f72-477b-9550-e90e92935545"
+ },
+ {
+  "id": "newp-13-en",
+  "pair": "newp-13",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Reproduce exact Go binary and static frontend before deploying a patch",
+  "expected": "6acc656e-07ed-42ff-ac53-06cec352541e"
+ },
+ {
+  "id": "newp-13-de",
+  "pair": "newp-13",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Exakt dasselbe Go Binary und statische Frontend reproduzieren, bevor ein Patch deployt wird",
+  "expected": "6acc656e-07ed-42ff-ac53-06cec352541e"
+ },
+ {
+  "id": "newp-14-en",
+  "pair": "newp-14",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Manual report approval after email verification without affecting other forms",
+  "expected": "4f361769-7f49-43e1-b337-7fc380023407"
+ },
+ {
+  "id": "newp-14-de",
+  "pair": "newp-14",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Manuelle Report-Genehmigung nach E-Mail-Verifizierung, ohne andere Formulare zu beeinflussen",
+  "expected": "4f361769-7f49-43e1-b337-7fc380023407"
+ },
+ {
+  "id": "newp-15-en",
+  "pair": "newp-15",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Crash-safe approval in PostgreSQL",
+  "expected": "abf288c3-012a-4b2a-bb1a-6975716fa26a"
+ },
+ {
+  "id": "newp-15-de",
+  "pair": "newp-15",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Absturzsichere Genehmigung in PostgreSQL",
+  "expected": "abf288c3-012a-4b2a-bb1a-6975716fa26a"
+ },
+ {
+  "id": "newp-16-en",
+  "pair": "newp-16",
+  "lang": "en",
+  "kind": "positive",
+  "query": "BEFORE DELETE trigger blocks ON DELETE CASCADE",
+  "expected": "764efd83-ab42-4db8-bfd6-b804768467eb"
+ },
+ {
+  "id": "newp-16-de",
+  "pair": "newp-16",
+  "lang": "de",
+  "kind": "positive",
+  "query": "BEFORE DELETE Trigger blockiert ON DELETE CASCADE",
+  "expected": "764efd83-ab42-4db8-bfd6-b804768467eb"
+ },
+ {
+  "id": "newp-17-en",
+  "pair": "newp-17",
+  "lang": "en",
+  "kind": "positive",
+  "query": "go:embed picks up macOS AppleDouble files",
+  "expected": "628a941d-af8b-4f72-97be-b282c1e71640"
+ },
+ {
+  "id": "newp-17-de",
+  "pair": "newp-17",
+  "lang": "de",
+  "kind": "positive",
+  "query": "go:embed erfasst macOS AppleDouble Dateien",
+  "expected": "628a941d-af8b-4f72-97be-b282c1e71640"
+ },
+ {
+  "id": "newp-18-en",
+  "pair": "newp-18",
+  "lang": "en",
+  "kind": "positive",
+  "query": "sshd PasswordAuthentication no has no effect",
+  "expected": "122ea5a5-a76b-41cf-a291-39ae7cb376bf"
+ },
+ {
+  "id": "newp-18-de",
+  "pair": "newp-18",
+  "lang": "de",
+  "kind": "positive",
+  "query": "sshd PasswordAuthentication no hat keine Wirkung",
+  "expected": "122ea5a5-a76b-41cf-a291-39ae7cb376bf"
+ },
+ {
+  "id": "newp-19-en",
+  "pair": "newp-19",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Get the real client IP behind Cloudflare",
+  "expected": "94789783-09b8-4a0d-9cbc-eb222fd4a470"
+ },
+ {
+  "id": "newp-19-de",
+  "pair": "newp-19",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Die echte Client-IP hinter Cloudflare ermitteln",
+  "expected": "94789783-09b8-4a0d-9cbc-eb222fd4a470"
+ },
+ {
+  "id": "newp-20-en",
+  "pair": "newp-20",
+  "lang": "en",
+  "kind": "positive",
+  "query": "pgvector ivfflat index returns zero rows",
+  "expected": "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b"
+ },
+ {
+  "id": "newp-20-de",
+  "pair": "newp-20",
+  "lang": "de",
+  "kind": "positive",
+  "query": "pgvector ivfflat Index liefert null Zeilen",
+  "expected": "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b"
+ },
+ {
+  "id": "newp-21-en",
+  "pair": "newp-21",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Caddy serves index.html instead of 404",
+  "expected": "439478d4-8867-42af-9f62-829a7b475a3a"
+ },
+ {
+  "id": "newp-21-de",
+  "pair": "newp-21",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Caddy liefert index.html statt 404",
+  "expected": "439478d4-8867-42af-9f62-829a7b475a3a"
+ },
+ {
+  "id": "newp-22-en",
+  "pair": "newp-22",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Docker published port is reachable despite UFW",
+  "expected": "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a"
+ },
+ {
+  "id": "newp-22-de",
+  "pair": "newp-22",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Docker veröffentlichter Port ist trotz UFW erreichbar",
+  "expected": "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a"
+ },
+ {
+  "id": "newp-23-en",
+  "pair": "newp-23",
+  "lang": "en",
+  "kind": "positive",
+  "query": "Hermes update fails with exit code 2",
+  "expected": "1d231b3f-2b4a-4f1c-91e6-a39211ec7323"
+ },
+ {
+  "id": "newp-23-de",
+  "pair": "newp-23",
+  "lang": "de",
+  "kind": "positive",
+  "query": "Hermes Update schlägt mit Exit-Code 2 fehl",
+  "expected": "1d231b3f-2b4a-4f1c-91e6-a39211ec7323"
+ },
+ {
+  "id": "newp-24-en",
+  "pair": "newp-24",
+  "lang": "en",
+  "kind": "positive",
+  "query": "IMAP UID pagination skips messages when UIDs have gaps",
+  "expected": "4eab876c-a253-4c87-9f91-149804a83cc8"
+ },
+ {
+  "id": "newp-24-de",
+  "pair": "newp-24",
+  "lang": "de",
+  "kind": "positive",
+  "query": "IMAP UID-Paginierung überspringt Nachrichten, wenn UIDs Lücken haben",
+  "expected": "4eab876c-a253-4c87-9f91-149804a83cc8"
+ },
+ {
+  "id": "newn-00-en",
+  "pair": "newn-00",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How to configure Prometheus Alertmanager mute timings for weekends?",
+  "expected": null
+ },
+ {
+  "id": "newn-00-de",
+  "pair": "newn-00",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie konfiguriere ich Prometheus Alertmanager Mute Timings für Wochenenden?",
+  "expected": null
+ },
+ {
+  "id": "newn-01-en",
+  "pair": "newn-01",
+  "lang": "en",
+  "kind": "negative",
+  "query": "Why do Blender Geometry Nodes instance offsets ignore scale?",
+  "expected": null
+ },
+ {
+  "id": "newn-01-de",
+  "pair": "newn-01",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Warum ignorieren Blender Geometry Nodes Instanz-Offsets die Skalierung?",
+  "expected": null
+ },
+ {
+  "id": "newn-02-en",
+  "pair": "newn-02",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How to refresh an Excel PivotTable cache with a VBA macro?",
+  "expected": null
+ },
+ {
+  "id": "newn-02-de",
+  "pair": "newn-02",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie aktualisiere ich den Excel PivotTable-Cache mit einem VBA-Makro?",
+  "expected": null
+ },
+ {
+  "id": "newn-03-en",
+  "pair": "newn-03",
+  "lang": "en",
+  "kind": "negative",
+  "query": "Why does a Kafka consumer group keep rebalancing after every deploy?",
+  "expected": null
+ },
+ {
+  "id": "newn-03-de",
+  "pair": "newn-03",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Warum rebalanciert eine Kafka Consumer Group nach jedem Deploy immer wieder?",
+  "expected": null
+ },
+ {
+  "id": "newn-04-en",
+  "pair": "newn-04",
+  "lang": "en",
+  "kind": "negative",
+  "query": "How to recover a locked Terraform state file in an S3 backend?",
+  "expected": null
+ },
+ {
+  "id": "newn-04-de",
+  "pair": "newn-04",
+  "lang": "de",
+  "kind": "negative",
+  "query": "Wie stelle ich eine gesperrte Terraform State-Datei in einem S3 Backend wieder her?",
+  "expected": null
+ }
+]
