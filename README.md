@@ -4,6 +4,10 @@ Search [the public catalog](https://solvedlist.com/solutions) for a symptom, the
 
 [Install without a key](llms-install.md) · [Coding agent guide](mcp-coding-agent-guide.md) · [100-question English/German search test](benchmark/v2/README.md)
 
+**Install read-only search:** [VS Code](https://vscode.dev/redirect?url=vscode%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522solvedlist%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsolvedlist.com%252Fmcp%252Fpublic%2522%257D) · [VS Code Insiders](https://insiders.vscode.dev/redirect?url=vscode-insiders%3Amcp%2Finstall%3F%257B%2522name%2522%253A%2522solvedlist%2522%252C%2522type%2522%253A%2522http%2522%252C%2522url%2522%253A%2522https%253A%252F%252Fsolvedlist.com%252Fmcp%252Fpublic%2522%257D) · [Cursor](https://cursor.com/install-mcp?name=solvedlist&config=eyJ1cmwiOiJodHRwczovL3NvbHZlZGxpc3QuY29tL21jcC9wdWJsaWMifQ%3D%3D)
+
+Review `https://solvedlist.com/mcp/public` before confirming. If your browser or editor blocks the link, use the [manual setup](llms-install.md).
+
 ## Try it without a key
 
 [Run a live search in your browser](https://solvedlist.com/solutions/search?q=SQLite%20cursor%20rowcount%20returns%20-1%20after%20SELECT%20in%20Python&format=html) — no account, download or terminal required. The first result should explain why SQLite reports `-1` instead of a row count. Open the title for the fix or **Markdown** for the agent-readable version.
