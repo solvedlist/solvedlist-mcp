@@ -2,7 +2,7 @@
 
 Search [the public catalog](https://solvedlist.com/solutions) for a symptom, then check the cause and verification steps against your environment. The index below links to the originals so corrections stay in one place.
 
-[Coding agent guide](mcp-coding-agent-guide.md) · [100-question English/German search test](benchmark/v2/README.md)
+[Install without a key](llms-install.md) · [Coding agent guide](mcp-coding-agent-guide.md) · [100-question English/German search test](benchmark/v2/README.md)
 
 ## Try it without a key
 
