@@ -1,0 +1,772 @@
+[
+  {
+    "id": "old-00-en",
+    "expected": "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b",
+    "top": "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-00-de",
+    "expected": "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b",
+    "top": "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-01-en",
+    "expected": "5c86f899-cf74-4a20-914f-7ace0e1f838c",
+    "top": "5c86f899-cf74-4a20-914f-7ace0e1f838c",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-01-de",
+    "expected": "5c86f899-cf74-4a20-914f-7ace0e1f838c",
+    "top": "5c86f899-cf74-4a20-914f-7ace0e1f838c",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-02-en",
+    "expected": "32e2336c-e053-4ac7-bad4-622becf3f88e",
+    "top": "32e2336c-e053-4ac7-bad4-622becf3f88e",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-02-de",
+    "expected": "32e2336c-e053-4ac7-bad4-622becf3f88e",
+    "top": "32e2336c-e053-4ac7-bad4-622becf3f88e",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-03-en",
+    "expected": "293aa4c7-9f36-476f-988a-598c5e7df6cf",
+    "top": "293aa4c7-9f36-476f-988a-598c5e7df6cf",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-03-de",
+    "expected": "293aa4c7-9f36-476f-988a-598c5e7df6cf",
+    "top": "293aa4c7-9f36-476f-988a-598c5e7df6cf",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-04-en",
+    "expected": "3f14b91b-cbe4-496a-a850-66027fda3b14",
+    "top": "3f14b91b-cbe4-496a-a850-66027fda3b14",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-04-de",
+    "expected": "3f14b91b-cbe4-496a-a850-66027fda3b14",
+    "top": "3f14b91b-cbe4-496a-a850-66027fda3b14",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-05-en",
+    "expected": "f4b5f02a-314d-4f7c-8dc7-dc823279a48f",
+    "top": "f4b5f02a-314d-4f7c-8dc7-dc823279a48f",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-05-de",
+    "expected": "f4b5f02a-314d-4f7c-8dc7-dc823279a48f",
+    "top": "f4b5f02a-314d-4f7c-8dc7-dc823279a48f",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-06-en",
+    "expected": "8e424d79-947d-4c1c-9c79-cf293458e858",
+    "top": "8e424d79-947d-4c1c-9c79-cf293458e858",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-06-de",
+    "expected": "8e424d79-947d-4c1c-9c79-cf293458e858",
+    "top": "8e424d79-947d-4c1c-9c79-cf293458e858",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-07-en",
+    "expected": "17f6e12d-eff7-449f-b2e8-78509426dddd",
+    "top": "17f6e12d-eff7-449f-b2e8-78509426dddd",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-07-de",
+    "expected": "17f6e12d-eff7-449f-b2e8-78509426dddd",
+    "top": "17f6e12d-eff7-449f-b2e8-78509426dddd",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-08-en",
+    "expected": "470658e9-4afc-4453-99de-8b7909d32ddb",
+    "top": "470658e9-4afc-4453-99de-8b7909d32ddb",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-08-de",
+    "expected": "470658e9-4afc-4453-99de-8b7909d32ddb",
+    "top": "470658e9-4afc-4453-99de-8b7909d32ddb",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-09-en",
+    "expected": "b2cd4749-ea54-469b-a82b-fecd77953c0b",
+    "top": "b2cd4749-ea54-469b-a82b-fecd77953c0b",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-09-de",
+    "expected": "b2cd4749-ea54-469b-a82b-fecd77953c0b",
+    "top": "b2cd4749-ea54-469b-a82b-fecd77953c0b",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-10-en",
+    "expected": "42d9b811-2602-4248-ac51-b09063e4f560",
+    "top": "42d9b811-2602-4248-ac51-b09063e4f560",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-10-de",
+    "expected": "42d9b811-2602-4248-ac51-b09063e4f560",
+    "top": "42d9b811-2602-4248-ac51-b09063e4f560",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-11-en",
+    "expected": "f18df6df-160f-459a-84cb-d094d2af351e",
+    "top": "f18df6df-160f-459a-84cb-d094d2af351e",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-11-de",
+    "expected": "f18df6df-160f-459a-84cb-d094d2af351e",
+    "top": "f18df6df-160f-459a-84cb-d094d2af351e",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-12-en",
+    "expected": "8a3da20f-96c0-47de-b9d3-2d6863bee2cc",
+    "top": "8a3da20f-96c0-47de-b9d3-2d6863bee2cc",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-12-de",
+    "expected": "8a3da20f-96c0-47de-b9d3-2d6863bee2cc",
+    "top": "8a3da20f-96c0-47de-b9d3-2d6863bee2cc",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-13-en",
+    "expected": "8463da72-5141-4d37-95ab-463cab0151d7",
+    "top": "8463da72-5141-4d37-95ab-463cab0151d7",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-13-de",
+    "expected": "8463da72-5141-4d37-95ab-463cab0151d7",
+    "top": "8463da72-5141-4d37-95ab-463cab0151d7",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-14-en",
+    "expected": "c4a5d6b5-e464-40d9-9de7-f1bc167d022f",
+    "top": "c4a5d6b5-e464-40d9-9de7-f1bc167d022f",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-14-de",
+    "expected": "c4a5d6b5-e464-40d9-9de7-f1bc167d022f",
+    "top": "c4a5d6b5-e464-40d9-9de7-f1bc167d022f",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-15-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-15-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-16-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-16-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-17-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-17-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-18-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-18-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-19-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "old-19-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-00-en",
+    "expected": "dd1578fb-40ca-4fcb-9d4d-596370463e51",
+    "top": "dd1578fb-40ca-4fcb-9d4d-596370463e51",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-00-de",
+    "expected": "dd1578fb-40ca-4fcb-9d4d-596370463e51",
+    "top": "dd1578fb-40ca-4fcb-9d4d-596370463e51",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-01-en",
+    "expected": "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75",
+    "top": "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-01-de",
+    "expected": "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75",
+    "top": "4b64abbd-717e-4bf8-b5ba-6ccf9f2d3e75",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-02-en",
+    "expected": "a6665bac-cf41-406c-a11b-ef261752d2a2",
+    "top": "a6665bac-cf41-406c-a11b-ef261752d2a2",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-02-de",
+    "expected": "a6665bac-cf41-406c-a11b-ef261752d2a2",
+    "top": "a6665bac-cf41-406c-a11b-ef261752d2a2",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-03-en",
+    "expected": "778e6177-2642-41b2-a71b-fba5eb1a5ca2",
+    "top": "778e6177-2642-41b2-a71b-fba5eb1a5ca2",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-03-de",
+    "expected": "778e6177-2642-41b2-a71b-fba5eb1a5ca2",
+    "top": "778e6177-2642-41b2-a71b-fba5eb1a5ca2",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-04-en",
+    "expected": "bf442e2e-49a7-437d-804e-dd84070a1f10",
+    "top": "bf442e2e-49a7-437d-804e-dd84070a1f10",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-04-de",
+    "expected": "bf442e2e-49a7-437d-804e-dd84070a1f10",
+    "top": "bf442e2e-49a7-437d-804e-dd84070a1f10",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-05-en",
+    "expected": "ed3af71f-15fd-47e6-a8bb-a4b1290651f9",
+    "top": "ed3af71f-15fd-47e6-a8bb-a4b1290651f9",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-05-de",
+    "expected": "ed3af71f-15fd-47e6-a8bb-a4b1290651f9",
+    "top": "ed3af71f-15fd-47e6-a8bb-a4b1290651f9",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-06-en",
+    "expected": "0e99617f-bccd-4359-92e2-b8111c669d64",
+    "top": "0e99617f-bccd-4359-92e2-b8111c669d64",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-06-de",
+    "expected": "0e99617f-bccd-4359-92e2-b8111c669d64",
+    "top": "0e99617f-bccd-4359-92e2-b8111c669d64",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-07-en",
+    "expected": "91b0ae91-4b6e-4d0f-80e9-1de8203d8290",
+    "top": "91b0ae91-4b6e-4d0f-80e9-1de8203d8290",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-07-de",
+    "expected": "91b0ae91-4b6e-4d0f-80e9-1de8203d8290",
+    "top": "91b0ae91-4b6e-4d0f-80e9-1de8203d8290",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-08-en",
+    "expected": "c5c330a7-6425-46fb-ad0a-186dda2f19fe",
+    "top": "c5c330a7-6425-46fb-ad0a-186dda2f19fe",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-08-de",
+    "expected": "c5c330a7-6425-46fb-ad0a-186dda2f19fe",
+    "top": "c5c330a7-6425-46fb-ad0a-186dda2f19fe",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-09-en",
+    "expected": "508979df-e26f-4cc0-ba2f-5783942e8a9c",
+    "top": "508979df-e26f-4cc0-ba2f-5783942e8a9c",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-09-de",
+    "expected": "508979df-e26f-4cc0-ba2f-5783942e8a9c",
+    "top": "508979df-e26f-4cc0-ba2f-5783942e8a9c",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-10-en",
+    "expected": "99edb154-a608-4b7c-ac59-f44d5852eb1f",
+    "top": "99edb154-a608-4b7c-ac59-f44d5852eb1f",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-10-de",
+    "expected": "99edb154-a608-4b7c-ac59-f44d5852eb1f",
+    "top": "99edb154-a608-4b7c-ac59-f44d5852eb1f",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-11-en",
+    "expected": "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6",
+    "top": "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-11-de",
+    "expected": "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6",
+    "top": "bf3c4d1a-eeca-49cf-affe-0b3e2f1b89b6",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-12-en",
+    "expected": "546b896b-9f72-477b-9550-e90e92935545",
+    "top": "546b896b-9f72-477b-9550-e90e92935545",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-12-de",
+    "expected": "546b896b-9f72-477b-9550-e90e92935545",
+    "top": "546b896b-9f72-477b-9550-e90e92935545",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-13-en",
+    "expected": "6acc656e-07ed-42ff-ac53-06cec352541e",
+    "top": "6acc656e-07ed-42ff-ac53-06cec352541e",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-13-de",
+    "expected": "6acc656e-07ed-42ff-ac53-06cec352541e",
+    "top": "6acc656e-07ed-42ff-ac53-06cec352541e",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-14-en",
+    "expected": "4f361769-7f49-43e1-b337-7fc380023407",
+    "top": "4f361769-7f49-43e1-b337-7fc380023407",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-14-de",
+    "expected": "4f361769-7f49-43e1-b337-7fc380023407",
+    "top": "4f361769-7f49-43e1-b337-7fc380023407",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-15-en",
+    "expected": "abf288c3-012a-4b2a-bb1a-6975716fa26a",
+    "top": "abf288c3-012a-4b2a-bb1a-6975716fa26a",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-15-de",
+    "expected": "abf288c3-012a-4b2a-bb1a-6975716fa26a",
+    "top": "abf288c3-012a-4b2a-bb1a-6975716fa26a",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-16-en",
+    "expected": "764efd83-ab42-4db8-bfd6-b804768467eb",
+    "top": "764efd83-ab42-4db8-bfd6-b804768467eb",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-16-de",
+    "expected": "764efd83-ab42-4db8-bfd6-b804768467eb",
+    "top": "764efd83-ab42-4db8-bfd6-b804768467eb",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-17-en",
+    "expected": "628a941d-af8b-4f72-97be-b282c1e71640",
+    "top": "628a941d-af8b-4f72-97be-b282c1e71640",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-17-de",
+    "expected": "628a941d-af8b-4f72-97be-b282c1e71640",
+    "top": "628a941d-af8b-4f72-97be-b282c1e71640",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-18-en",
+    "expected": "122ea5a5-a76b-41cf-a291-39ae7cb376bf",
+    "top": "122ea5a5-a76b-41cf-a291-39ae7cb376bf",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-18-de",
+    "expected": "122ea5a5-a76b-41cf-a291-39ae7cb376bf",
+    "top": "122ea5a5-a76b-41cf-a291-39ae7cb376bf",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-19-en",
+    "expected": "94789783-09b8-4a0d-9cbc-eb222fd4a470",
+    "top": "94789783-09b8-4a0d-9cbc-eb222fd4a470",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-19-de",
+    "expected": "94789783-09b8-4a0d-9cbc-eb222fd4a470",
+    "top": "94789783-09b8-4a0d-9cbc-eb222fd4a470",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-20-en",
+    "expected": "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b",
+    "top": "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-20-de",
+    "expected": "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b",
+    "top": "8beffc35-bc8e-478e-8ee0-6082a3ed6e9b",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-21-en",
+    "expected": "439478d4-8867-42af-9f62-829a7b475a3a",
+    "top": "439478d4-8867-42af-9f62-829a7b475a3a",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-21-de",
+    "expected": "439478d4-8867-42af-9f62-829a7b475a3a",
+    "top": "439478d4-8867-42af-9f62-829a7b475a3a",
+    "lexical": true,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-22-en",
+    "expected": "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a",
+    "top": "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-22-de",
+    "expected": "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a",
+    "top": "09b9973e-3f1d-46f5-a0e7-15fd6e7f7c1a",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-23-en",
+    "expected": "1d231b3f-2b4a-4f1c-91e6-a39211ec7323",
+    "top": "1d231b3f-2b4a-4f1c-91e6-a39211ec7323",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-23-de",
+    "expected": "1d231b3f-2b4a-4f1c-91e6-a39211ec7323",
+    "top": "1d231b3f-2b4a-4f1c-91e6-a39211ec7323",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-24-en",
+    "expected": "4eab876c-a253-4c87-9f91-149804a83cc8",
+    "top": "4eab876c-a253-4c87-9f91-149804a83cc8",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newp-24-de",
+    "expected": "4eab876c-a253-4c87-9f91-149804a83cc8",
+    "top": "4eab876c-a253-4c87-9f91-149804a83cc8",
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-00-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-00-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-01-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-01-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-02-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-02-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-03-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-03-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-04-en",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": "newn-04-de",
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 0,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 1,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 2,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 3,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 4,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 5,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 6,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 7,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 8,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  },
+  {
+    "id": 9,
+    "expected": null,
+    "top": null,
+    "lexical": false,
+    "threshold": 0.68
+  }
+]

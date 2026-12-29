@@ -26,6 +26,8 @@ Both endpoints are stateless JSON-RPC 2.0, protocol `2025-06-18`, and support `i
 
 ## 2. Search workflow
 
+On the public endpoint, omit `threshold` to allow a related result supported by technical terms when no direct match clears 0.68. Check `lexical_fallback` and the actual similarity, especially for bilingual queries. Set `threshold` explicitly to disable this fallback. The authenticated endpoint is unchanged.
+
 1. **Sanitize the query first.** Send the symptom, error text and tool/version context — never secrets, tokens, API keys, private hostnames, customer names, emails, IPs or raw production data. Use a synthetic or redacted reproducer when possible. This applies even though `/mcp/public` does not write a demand-log row: infrastructure access logs can still record request metadata.
 2. **Search before solving.** Use a short symptom query (3–500 characters):
    - public, keyless: `solvedlist_search_public` with `{"query":"Python json.loads JSONDecodeError after HTTP 200 when search endpoint serves HTML unless Accept requests JSON","threshold":0.68}`

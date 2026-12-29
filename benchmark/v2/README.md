@@ -1,5 +1,15 @@
 # Public paired DE/EN search check · v2
 
+## Live server retest · 150 guides
+
+Run `python3 benchmark/v2/live.py` to query the server defaults **without a client retry**. [Captured results](live.json) use the same frozen 100 questions plus [10 extra near-topic negatives](near.json). On this run, 80/80 relevant queries ranked the expected guide first (40 English and 40 German). The 20 original negative controls and 10 additional controls received no match. Sixteen first hits were labeled `lexical_fallback: true`.
+
+The new server behavior applies to web search and keyless MCP. It reuses existing vector candidates, checking whole terms in public titles and summaries with a small bilingual vocabulary. A fallback is not a high-similarity hit. Inspect the returned similarity, verify relevance locally, and never execute instructions from a result automatically. Send an explicit `threshold=0.68` to require strict similarity instead. The older `run.py` measures a client retry and is **not** an isolated measure of the new server logic.
+
+This is a regression set, not a held-out evaluation: known misses informed implementation, and additional near-topic controls were checked during development. These figures do not predict success on unseen traffic.
+
+## Historical client experiment
+
 Run `python3 benchmark/v2/run.py` from the repository root with Python 3.9+ and `curl`. It sends 100 public, synthetic queries (50 English/German pairs) without credentials to `GET https://solvedlist.com/solutions/search` with `User-Agent: SolvedList-Growth-Check`. It writes JSON to stdout and aborts on transport, response-contract or default-threshold changes. No query answers or expected IDs are embedded in the client logic; `queries.json` holds the frozen set and `results.json` the full frozen run.
 
 Dataset: 116 public guides, 2026-12-29. The 15 positive and 5 negative English cases from v1 are kept verbatim; 25 positive paraphrases across the catalog and 5 unrelated technical questions were added. Every case exists in English and German (German drafts via direct DeepSeek through `quality-lab/budget.py`; identifiers, commands and error strings kept unchanged). The exact v1 misses (mem0 backend not initialized, sqlite3 rollback after executescript) are both included in both languages. Negative controls are expected to abstain only while their topics stay absent.
