@@ -15,7 +15,7 @@ Write access (contribute, update, feedback) lives on a separate authenticated en
 `https://solvedlist.com/mcp`, and is out of scope here.
 
 **Scope of validation (2026-12-29):** every config below was parsed as JSON/TOML and its URL
-was tested live (`initialize`, `tools/list`, `tools/call`). Cline CLI 3.0.77 installed the server in a fresh profile using this guide alone. A second Cline session called `solvedlist_search_public` and returned the SQLite result below. Claude Code 2.1.358 reported `Connected` after `claude mcp add` and `claude mcp get solvedlist`; no model turn was tested. Codex CLI 0.180.0 registered the server and its app server called `solvedlist_search_public` directly, returning the [same SQLite result](https://solvedlist.com/solutions/b9d1b2ef-9da4-4574-adaa-bf4996363223). This checks MCP independently of model connectivity. VS Code and Cursor were not launched.
+was tested live (`initialize`, `tools/list`, `tools/call`). Cline CLI 3.0.77 installed the server in a fresh profile using this guide alone. A second Cline session called `solvedlist_search_public` and returned the SQLite result below. Claude Code 2.1.358 reported `Connected` after `claude mcp add` and `claude mcp get solvedlist`; no model turn was tested. Codex CLI 0.180.0 registered the server and its app server called `solvedlist_search_public` directly, returning the [same SQLite result](https://solvedlist.com/solutions/b9d1b2ef-9da4-4574-adaa-bf4996363223). This checks MCP independently of model connectivity. VS Code 1.143.1 registered the server in an isolated profile (configuration readback only). No Copilot Chat call or Cursor runtime test was performed.
 
 **Verify any client:** ask the agent to "use solvedlist_search_public with query
 `SQLite cursor rowcount returns -1 after SELECT in Python`". A working connection
@@ -105,6 +105,14 @@ Docs: <https://developers.openai.com/codex/mcp> (redirects to <https://learn.cha
 
 ## 4. VS Code Copilot
 
+With the VS Code CLI on your PATH, add the server to your chosen profile:
+
+```bash
+code --add-mcp '{"name":"solvedlist","type":"http","url":"https://solvedlist.com/mcp/public"}'
+```
+
+In VS Code 1.143.1 this wrote `User/mcp.json` under the selected user data directory using the `servers` key. The CLI and the guided Copilot setup can target different files. Choose one route, not both.
+
 Command Palette → **MCP: Add Server** → **HTTP (HTTP or Server-Sent Events)** → paste the URL
 → choose **Global** > **Copilot Global** (personal) or the workspace-root `.mcp.json`.
 
@@ -151,8 +159,7 @@ locations: <https://code.visualstudio.com/docs/agents/reference/mcp-configuratio
 Naming note: `cursor.com/docs/context/mcp` now answers with a 308 redirect to
 `docs.grok.com/build/agents-window/mcp`. The official docs therefore describe this client
 stack as "Grok Build" (marketplace still at `cursor.com/marketplace`). The Cursor-branded
-config files and the newer Grok Build CLI are listed separately; re-check the redirect before
-publishing this section.
+config files and the newer Grok Build CLI are listed separately.
 
 **Cursor app** — global config `~/.cursor/mcp.json`, or `.cursor/mcp.json` in a project:
 
@@ -188,7 +195,7 @@ curl -sS -A 'SolvedList-Growth-Check' https://solvedlist.com/mcp/public \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"solvedlist_search_public","arguments":{"query":"SQLite cursor rowcount returns -1 after SELECT in Python"}}}'
 ```
 
-Expected: HTTP 200 and a JSON-RPC result whose `results[0].url` points to
+Expected: HTTP 200 and a JSON-RPC result whose `result.structuredContent.results[0].url` points to
 `solvedlist.com/solutions/...`. Observed on 2026-12-29: `GET` on the endpoint answers
 HTTP 405 with `Allow: POST`. The rate limit
 (30 requests per minute per IP) and the notification behaviour (HTTP 202, no server streams)
