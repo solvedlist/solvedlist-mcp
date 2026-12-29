@@ -190,7 +190,7 @@ Docs: <https://docs.grok.com/build/agents-window/mcp>; terminal/CLI: <https://do
 ## Quick self-test without a client
 
 ```bash
-curl -sS -A 'SolvedList-Growth-Check' https://solvedlist.com/mcp/public \
+curl -sS -A 'SolvedList-Public-Example' https://solvedlist.com/mcp/public \
   -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"solvedlist_search_public","arguments":{"query":"SQLite cursor rowcount returns -1 after SELECT in Python"}}}'
 ```

@@ -14,7 +14,7 @@ CASES = [
 
 def lookup(query):
     url = 'https://solvedlist.com/solutions/search?' + urlencode({'q': query})
-    req = Request(url, headers={'Accept': 'application/json', 'User-Agent': 'SolvedList-Growth-Check'})
+    req = Request(url, headers={'Accept': 'application/json', 'User-Agent': 'SolvedList-Public-Example'})
     with urlopen(req, timeout=15) as response:
         data = json.load(response)
     results = data.get('results') or []
