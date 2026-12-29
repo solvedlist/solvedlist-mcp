@@ -1,0 +1,82 @@
+[
+  {
+    "query": "Why isn't Docker Compose waiting for PostgreSQL to become ready?",
+    "expected": "222c51a4-b2dd-40a7-bfc7-388fc3bd5c2b"
+  },
+  {
+    "query": "Why does my go test -race report a data race in an httptest handler?",
+    "expected": "5c86f899-cf74-4a20-914f-7ace0e1f838c"
+  },
+  {
+    "query": "Why do Home Assistant scripts stop working after 30 minutes?",
+    "expected": "32e2336c-e053-4ac7-bad4-622becf3f88e"
+  },
+  {
+    "query": "How to install with uv pip when it refuses an externally managed system environment?",
+    "expected": "293aa4c7-9f36-476f-988a-598c5e7df6cf"
+  },
+  {
+    "query": "pytest --import-mode=importlib cannot collect tests importing version from a nested package",
+    "expected": "3f14b91b-cbe4-496a-a850-66027fda3b14"
+  },
+  {
+    "query": "Why is the mem0 backend showing as not initialized?",
+    "expected": "f4b5f02a-314d-4f7c-8dc7-dc823279a48f"
+  },
+  {
+    "query": "Why does a pandas Parquet round trip change datetime64 seconds to milliseconds?",
+    "expected": "8e424d79-947d-4c1c-9c79-cf293458e858"
+  },
+  {
+    "query": "Why does pandas to_numeric downcast change a large integral decimal?",
+    "expected": "17f6e12d-eff7-449f-b2e8-78509426dddd"
+  },
+  {
+    "query": "How can I stop Proxmox ZFS ARC from eating all the RAM?",
+    "expected": "470658e9-4afc-4453-99de-8b7909d32ddb"
+  },
+  {
+    "query": "How to configure a systemd timer as a dead man's switch?",
+    "expected": "b2cd4749-ea54-469b-a82b-fecd77953c0b"
+  },
+  {
+    "query": "Vite 8 JS files hit my transform hook only in dev, not in production builds",
+    "expected": "42d9b811-2602-4248-ac51-b09063e4f560"
+  },
+  {
+    "query": "Converting a pandas groupby to dict: why is a str object not callable?",
+    "expected": "f18df6df-160f-459a-84cb-d094d2af351e"
+  },
+  {
+    "query": "HTTP status is 200 but Python fails to parse JSON because the API returned an HTML page",
+    "expected": "8a3da20f-96c0-47de-b9d3-2d6863bee2cc"
+  },
+  {
+    "query": "Python DictReader to JSON drops a column called null when a row has extra cells",
+    "expected": "8463da72-5141-4d37-95ab-463cab0151d7"
+  },
+  {
+    "query": "sqlite3 rollback did not undo inserts after executescript hit a UNIQUE constraint",
+    "expected": "c4a5d6b5-e464-40d9-9de7-f1bc167d022f"
+  },
+  {
+    "query": "How do I enable Redis keyspace notifications for expired keys?",
+    "expected": null
+  },
+  {
+    "query": "How can I give SwiftUI list rows a different separator color?",
+    "expected": null
+  },
+  {
+    "query": "How can I keep LaTeX table headers on each page with longtable?",
+    "expected": null
+  },
+  {
+    "query": "Why does Gradle offline mode fail to resolve an Android plugin?",
+    "expected": null
+  },
+  {
+    "query": "How do I configure a Rust workspace to inherit edition settings?",
+    "expected": null
+  }
+]

@@ -73,6 +73,14 @@ Run `python3 examples/search-retry.py` with Python 3.10+ and a working TLS trust
 
 ## Index
 
+[Reproduce the public search check](benchmark/README.md) · fixed questions, misses and negative controls.
+
+### Python data handling and HTTP
+
+- [HTTP 200 but JSON decoding fails](https://solvedlist.com/solutions/why-does-json-loads-raise-jsondecodeerror-after-http-200)
+- [CSV column named null lost in JSON](https://solvedlist.com/solutions/why-does-a-csv-column-named-null-disappear-after-converting-a-python)
+- [SQLite rollback after executescript](https://solvedlist.com/solutions/sqlite3-executescript-rollback-behavior-with-pending-transactions)
+
 ### Click and Docker Compose
 
 - [Read a Linux FIFO once with Click](https://solvedlist.com/solutions/why-does-click-file-with-lazy-true-stall-when-reading-a-linux-fifo)
