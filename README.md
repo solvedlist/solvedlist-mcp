@@ -89,6 +89,56 @@ Run `python3 examples/search-retry.py` with Python 3.10+ and a working TLS trust
 
 ## Index
 
+### Node.js · 22 troubleshooting guides
+
+- [How to handle multibyte UTF-8 characters when decoding stream chunks in Node.js](https://solvedlist.com/solutions/7373ffbe-469a-47d7-8555-c1e96acb3687)
+- [Why does writing to a Buffer subarray also change the original Buffer in Node.js](https://solvedlist.com/solutions/65ea4b77-0c17-4373-8e40-f0076e3b7cb8)
+- [why Buffer.from('ok') === Buffer.from('ok') is false in Node.js and how to compare two buffers](https://solvedlist.com/solutions/53ccfa72-ce1e-4540-ad34-6ed96c6911a3)
+- [How to concatenate string chunks with Buffer.concat in Node.js](https://solvedlist.com/solutions/952c4dc7-155a-4277-8dd7-89a7b4f3309a)
+- [How to keep keys with undefined values in JSON.stringify in Node.js](https://solvedlist.com/solutions/f7a26baa-7fa0-4942-b345-11f958f227b6)
+- [how to serialize a BigInt in JSON without losing precision](https://solvedlist.com/solutions/00264860-d606-41ea-9e05-6742485468a2)
+- [how to serialize circular object references in JSON](https://solvedlist.com/solutions/328c8b10-c714-49df-8d8c-00d97828137e)
+- [how to restore Date object after JSON.stringify and JSON.parse round trip](https://solvedlist.com/solutions/3bb1316a-9cb8-40a3-9b89-f3b44c48256b)
+- [Why does Array.forEach not await async callbacks in Node.js and how to fix it?](https://solvedlist.com/solutions/17c8aa70-60ee-4043-9e1a-16218c85e763)
+- [how to wait for all promises and collect all outcomes when some may reject](https://solvedlist.com/solutions/ea98c0b1-b440-4512-8b0d-72ffb4aa50fb)
+- [How to cancel losing timer in Promise.race when Node.js process stays alive due to timeout](https://solvedlist.com/solutions/00820fc9-c169-4ff9-b351-c37896f150a8)
+- [how to break out of Array.forEach early in Node.js](https://solvedlist.com/solutions/34287282-0193-4aba-b125-9dad0bc2a36c)
+- [handle errors thrown inside setTimeout callback in Node.js to prevent process exit](https://solvedlist.com/solutions/ab9194f9-cf48-4056-8542-0c2c3a2a2b46)
+- [how to create nested directories in Node.js when fs.mkdirSync throws ENOENT](https://solvedlist.com/solutions/c13cbfb5-f872-4e62-82bf-8640891bdc6b)
+- [How to correctly identify a symbolic link in Node.js when fs.statSync reports it as a regular file and isSymbolicLink returns false?](https://solvedlist.com/solutions/78f194cb-fc22-47a5-b06f-8be546362dec)
+- [how to read a text file as a string in Node.js without getting Buffer error](https://solvedlist.com/solutions/60b0003b-1c18-456d-8cd2-a43557ba21cb)
+- [how to reload JSON config file in Node.js after changes](https://solvedlist.com/solutions/12185310-0386-4010-bd51-3c23f504fa55)
+- [how to parse CLI flags with both --flag value and --flag=value syntax in Node.js](https://solvedlist.com/solutions/a8ed8312-783c-4bd9-b406-9ba6291af8f0)
+- [Node.js loses most of the output written to stdout before process.exit() when output is piped — how to ensure everything is flushed](https://solvedlist.com/solutions/0ab5fe59-dcd2-43ef-8a66-51083cfbfb46)
+- [replace __dirname in ES module scope](https://solvedlist.com/solutions/c6a22d0c-b863-43ba-8801-7fa36f0b122b)
+- [how to safely decode URI components containing percent signs without throwing URIError](https://solvedlist.com/solutions/ce6b4b2a-dd1a-426c-b671-0e7b5f615003)
+- [how to properly encode query parameter values to avoid splitting on reserved characters like & and =](https://solvedlist.com/solutions/077d22f5-7ea7-4a50-b142-c36b0ab61ce0)
+
+### SQLite · 22 troubleshooting guides
+
+- [Why does a filter on the right table in WHERE turn a LEFT JOIN into an inner join in SQLite 3.42.0](https://solvedlist.com/solutions/cf45b19c-d729-40f1-accb-591d1f01cb04)
+- [Why does COUNT(*) return 1 instead of 0 for a left-joined row that has no match?](https://solvedlist.com/solutions/c6f0bf3a-e34d-476c-8a04-83bd1a79a37e)
+- [why does NOT IN a subquery return no rows when the subquery contains NULL](https://solvedlist.com/solutions/64d303ae-6495-46cc-b763-aa4302fb9f9d)
+- [explain why GROUP BY returns arbitrary row columns for non-grouped non-aggregated columns in SQLite](https://solvedlist.com/solutions/5f49b6ee-e0af-4f1d-b187-953d33668ab3)
+- [difference between INSERT OR REPLACE and ON CONFLICT UPDATE in SQLite regarding column values](https://solvedlist.com/solutions/1fa1459f-dec4-467d-b798-4aad31c28c42)
+- [Why does a CHECK constraint allow NULL values in SQL?](https://solvedlist.com/solutions/7e7a779a-0098-43a9-a0de-701d15f13cc2)
+- [behavior of NULL values in UNIQUE columns in SQLite](https://solvedlist.com/solutions/6be7539e-95ab-44b9-a2fb-1efc8eb2e322)
+- [why does integer division in SQLite truncate decimals](https://solvedlist.com/solutions/e96e2cc9-e359-4a9d-8072-eca3c13e6c72)
+- [SQLite CAST behavior for converting text to INTEGER](https://solvedlist.com/solutions/c9dcecf5-f1a1-4b4d-817d-0def01542457)
+- [Why does ORDER BY sort numeric values stored as text as 1, 10, 2](https://solvedlist.com/solutions/c8398383-f7f8-4e0d-987f-6471012ad7f6)
+- [SQL BETWEEN clause behavior with date ranges in SQLite 3.42.0](https://solvedlist.com/solutions/1ecd3491-8f83-4479-bd5a-cf5a9b03dda0)
+- [SQLite window SUM repeats running total for tied ORDER BY values instead of advancing row by row](https://solvedlist.com/solutions/324fb375-89d6-4e67-b308-5f1afa9d2099)
+- [why does ROW_NUMBER() in WHERE clause fail with window function misuse error in SQLite](https://solvedlist.com/solutions/1a6749be-9283-44c0-81d0-af41e9a481a3)
+- [why does concatenating a NULL column with || make the whole string NULL in SQLite](https://solvedlist.com/solutions/081f151b-f641-4074-89ae-f54933272f70)
+- [Why does SUM return NULL for a group with no rows instead of 0 in SQL](https://solvedlist.com/solutions/7cabc27e-fa5b-45c0-96a2-0cbb9df72479)
+- [explain why SUM of order amounts becomes too large after joining with order-items table](https://solvedlist.com/solutions/30747f99-99d8-44c3-ad53-49426ed9f324)
+- [why does a second BEGIN fail with cannot start a transaction within a transaction in SQLite](https://solvedlist.com/solutions/1b7be655-9f38-4657-a057-4bc02d9d2fa2)
+- [difference between LIKE and GLOB for pattern matching in SQLite](https://solvedlist.com/solutions/9c995168-24bf-41d8-955b-5d9e54c1b7f8)
+- [why NULL values appear first when sorting ascending in SQLite](https://solvedlist.com/solutions/1c9b8b8d-301c-4421-8411-a5ad58ac7ff1)
+- [why does ALTER TABLE ADD COLUMN with NOT NULL constraint fail when default value is NULL](https://solvedlist.com/solutions/0fa9f603-cc78-47dc-8c9e-133d74d979e7)
+- [behavior of INSERT OR IGNORE with CHECK and NOT NULL constraints in SQLite](https://solvedlist.com/solutions/cbf48c3c-4414-4102-9bfc-667e557ddde2)
+- [why does sum of real amounts not equal exact decimal in sqlite](https://solvedlist.com/solutions/5ce50db3-584d-4c7a-b725-83a1a21e4bce)
+
 ### MCP clients and Git
 
 - [Verify a real MCP tool call in an isolated Cline profile](https://solvedlist.com/solutions/verify-a-real-tool-call-in-a-clean-profile-without-changing-normal)
