@@ -1,0 +1,41 @@
+name: Report a search outcome
+description: Tell us whether a technical fix helped with a real task. Misses are welcome.
+title: '[Search outcome] '
+body:
+  - type: markdown
+    attributes:
+      value: 'This report is public and linked to your GitHub account. Use a generic title. Do not include raw queries, identifiers, private links, logs, code, personal data or secrets.'
+  - type: dropdown
+    id: context
+    attributes:
+      label: What were you doing?
+      options:
+        - Solving a real task
+        - Trying a demo or test
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: How did you search?
+      options: [Browser, MCP, REST, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What happened?
+      options:
+        - No result
+        - Wrong result
+        - Relevant result but not applied
+        - Applied but did not solve the issue
+        - Applied and verified the fix locally
+        - Could not connect
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: Optional check or missing topic
+      description: Describe the observable change or the missing topic in general terms only.

@@ -10,6 +10,8 @@ Review `https://solvedlist.com/mcp/public` before confirming. If your browser or
 
 ## Try it without a key
 
+**Working on a real bug?** [Browse the catalog](https://solvedlist.com/solutions) or search by symptom with the read-only MCP tool. Use only non-sensitive details. If you have a minute, [report what happened](https://github.com/solvedlist/solvedlist-mcp/issues/new?template=search-outcome.yml). A miss is useful too. Feedback is optional and public on GitHub; leave out private details and logs.
+
 [Run a live search in your browser](https://solvedlist.com/solutions/search?q=SQLite%20cursor%20rowcount%20returns%20-1%20after%20SELECT%20in%20Python&format=html) — no account, download or terminal required. The first result should explain why SQLite reports `-1` instead of a row count. Open the title for the fix or **Markdown** for the agent-readable version.
 
 **Already using an MCP client?** Add `https://solvedlist.com/mcp/public` as a Streamable HTTP server with no authentication. Ask your agent:
